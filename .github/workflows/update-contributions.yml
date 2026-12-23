@@ -1,0 +1,47 @@
+name: Update HEX ENERGY
+
+on:
+  schedule:
+    # Daily at 04:23 UTC (09:53 IST)
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/gen_hex_energy.py
+      - .github/workflows/update-contributions.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hex-energy
+  cancel-in-progress: false
+
+jobs:
+  update-hex-energy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Generate HEX ENERGY SVGs
+        env:
+          GH_CONTRIBUTIONS_TOKEN: ${{ secrets.GH_CONTRIBUTIONS_TOKEN }}
+        run: python scripts/gen_hex_energy.py
+
+      - name: Commit updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/hex-energy.svg assets/hex-energy-light.svg
+          if git diff --cached --quiet; then
+            echo "HEX ENERGY is already up to date."
+          else
+            git commit -m "Update HEX ENERGY contribution SVGs"
+            git push
+          fi
