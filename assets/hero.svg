@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title">
+  <title id="title">Aakanksha, CS student, Web and Game Developer</title>
+  <defs>
+    <radialGradient id="aura">
+      <stop offset="0" stop-color="#D7143A" stop-opacity="0.45"/>
+      <stop offset="0.45" stop-color="#3A0715" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#08030B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shade">
+      <stop offset="0" stop-color="#08030B" stop-opacity="0.96"/>
+      <stop offset="0.65" stop-color="#08030B" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#08030B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="energy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D7143A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FF5C77"/>
+      <stop offset="1" stop-color="#D7143A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="420" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .outer { animation: turn 60s linear infinite; }
+    .inner { animation: turn 40s linear infinite reverse; }
+    .ribbon { fill: none; stroke: url(#energy); stroke-linecap: round; stroke-dasharray: 260 140; animation: flow 11s linear infinite; }
+    .r2 { animation-duration: 14s; animation-direction: reverse; }
+    .r3 { animation-duration: 9s; }
+    .ember { fill: #FF5C77; opacity: 0; animation: rise 7s ease-in infinite; }
+    .aura { animation: breathe 6s ease-in-out infinite; }
+    .ghost { fill: #D7143A; opacity: 0; animation: flicker 8s linear infinite; }
+    @keyframes turn { to { transform: rotate(360deg); } }
+    @keyframes flow { to { stroke-dashoffset: -400; } }
+    @keyframes rise {
+      0% { transform: translateY(0); opacity: 0; }
+      20% { opacity: 0.9; }
+      100% { transform: translateY(-190px); opacity: 0; }
+    }
+    @keyframes breathe { 50% { opacity: 0.65; } }
+    @keyframes flicker {
+      0%, 92%, 96%, 100% { opacity: 0; transform: translate(0, 0); }
+      92.5%, 95.5% { opacity: 0.85; transform: translate(-7px, 2px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="#08030B"/>
+    <ellipse class="aura" cx="600" cy="210" rx="520" ry="260" fill="url(#aura)"/>
+
+    <path class="ribbon" stroke-width="2.5" d="M-40 330 C180 250 300 400 520 320 S900 210 1240 300"/>
+    <path class="ribbon r2" stroke-width="1.5" d="M-40 110 C200 190 340 30 600 80 S980 190 1240 90"/>
+    <path class="ribbon r3" stroke-width="1" d="M-40 360 C260 420 420 290 700 350 S1040 390 1240 240"/>
+
+    <g transform="translate(600 210)">
+      <g class="outer">
+        <circle r="198" fill="none" stroke="#D7143A" stroke-width="1.5" opacity="0.8"/>
+        <circle r="174" fill="none" stroke="#D7143A" stroke-width="0.8" stroke-dasharray="3 9" opacity="0.8"/>
+        <g class="serif" font-size="22" fill="#FF5C77" text-anchor="middle">
+          <text transform="rotate(0)" y="-179">{ }</text>
+          <text transform="rotate(30)" y="-179">;</text>
+          <text transform="rotate(60)" y="-179">&lt; &gt;</text>
+          <text transform="rotate(90)" y="-179">✦</text>
+          <text transform="rotate(120)" y="-179">( )</text>
+          <text transform="rotate(150)" y="-179">=&gt;</text>
+          <text transform="rotate(180)" y="-179">[ ]</text>
+          <text transform="rotate(210)" y="-179">;</text>
+          <text transform="rotate(240)" y="-179">&lt;/&gt;</text>
+          <text transform="rotate(270)" y="-179">✦</text>
+          <text transform="rotate(300)" y="-179">{ }</text>
+          <text transform="rotate(330)" y="-179">#</text>
+        </g>
+      </g>
+      <g class="inner" fill="none" stroke="#D7143A" opacity="0.55">
+        <circle r="148" stroke-width="1"/>
+        <path stroke-width="1" d="M0 -148 L128 74 L-128 74 Z M0 148 L-128 -74 L128 -74 Z"/>
+        <circle r="74" stroke-width="0.8" stroke-dasharray="14 8"/>
+      </g>
+    </g>
+
+    <ellipse cx="600" cy="214" rx="360" ry="112" fill="url(#shade)"/>
+
+    <g>
+      <circle class="ember" cx="170" cy="380" r="2.5"/>
+      <circle class="ember" cx="270" cy="340" r="1.5" style="animation-delay:-2s"/>
+      <circle class="ember" cx="360" cy="400" r="3" style="animation-delay:-4s"/>
+      <circle class="ember" cx="470" cy="390" r="2" style="animation-delay:-1s"/>
+      <circle class="ember" cx="730" cy="395" r="2" style="animation-delay:-5s"/>
+      <circle class="ember" cx="845" cy="370" r="3" style="animation-delay:-3s"/>
+      <circle class="ember" cx="930" cy="405" r="1.5" style="animation-delay:-6s"/>
+      <circle class="ember" cx="1040" cy="350" r="2.5" style="animation-delay:-2.5s"/>
+    </g>
+
+    <g class="serif" font-size="96" text-anchor="middle">
+      <text class="ghost" x="600" y="226">Aakanksha</text>
+      <text x="600" y="226" fill="#F7ECEE">Aakanksha</text>
+    </g>
+    <path d="M420 254 H780" stroke="url(#energy)" stroke-width="2"/>
+    <text class="sans" x="600" y="300" font-size="32" fill="#FF5C77" text-anchor="middle">CS student · Web &amp; Game Developer</text>
+  </g>
+</svg>
