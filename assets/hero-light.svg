@@ -1,105 +1,204 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title">
-  <title id="title">Aakanksha, CS student, Web and Game Developer</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-labelledby="title desc">
+  <title id="title">Aakanksha — Scarlet Witch animated banner</title>
+  <desc id="desc">A dark crimson chaos-magic banner with a floating crown, rotating rune circle, rising embers, glowing ribbons and the name AAKANKSHA lighting up letter by letter.</desc>
   <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6f2"/>
+      <stop offset="0.55" stop-color="#ffe9e4"/>
+      <stop offset="1" stop-color="#fff6f2"/>
+    </linearGradient>
     <radialGradient id="aura">
-      <stop offset="0" stop-color="#C4173C" stop-opacity="0.22"/>
-      <stop offset="0.5" stop-color="#F0D5DB" stop-opacity="0.85"/>
-      <stop offset="1" stop-color="#FBF3F4" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ff8fa3" stop-opacity="0.5"/>
+      <stop offset="0.5" stop-color="#ff8fa3" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ff8fa3" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="shade">
-      <stop offset="0" stop-color="#FBF3F4" stop-opacity="0.96"/>
-      <stop offset="0.65" stop-color="#FBF3F4" stop-opacity="0.82"/>
-      <stop offset="1" stop-color="#FBF3F4" stop-opacity="0"/>
+      <stop offset="0" stop-color="#fff6f2" stop-opacity="0.97"/>
+      <stop offset="0.62" stop-color="#fff6f2" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#fff6f2" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="energy" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#A30D2C" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#C4173C"/>
-      <stop offset="1" stop-color="#A30D2C" stop-opacity="0"/>
+    <linearGradient id="energy" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d7143a" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ff5c77"/>
+      <stop offset="1" stop-color="#d7143a" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="frame">
-      <rect width="1200" height="420" rx="18"/>
-    </clipPath>
+    <linearGradient id="tileDim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7d4da"/>
+      <stop offset="1" stop-color="#fbe6e7"/>
+    </linearGradient>
+    <linearGradient id="tileBright" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5c77"/>
+      <stop offset="0.5" stop-color="#d7143a"/>
+      <stop offset="1" stop-color="#8f0d28"/>
+    </linearGradient>
+    <linearGradient id="crownGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8fa3"/>
+      <stop offset="0.5" stop-color="#d7143a"/>
+      <stop offset="1" stop-color="#7c0d24"/>
+    </linearGradient>
+    <pattern id="hexPat" width="56" height="96" patternUnits="userSpaceOnUse">
+      <path d="M28 2 L52 16 L52 44 L28 58 L4 44 L4 16 Z M28 38 L52 52 L52 80 L28 94 L4 80 L4 52 Z" fill="none" stroke="#d7143a" stroke-width="1"/>
+    </pattern>
+    <filter id="crownGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#d7143a" flood-opacity="0.65"/>
+    </filter>
+    <filter id="tileGlow" x="-50%" y="-50%" width="200%" height="220%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#ff5c77" flood-opacity="0.9"/>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="450" rx="18"/></clipPath>
   </defs>
   <style>
     .serif { font-family: Georgia, 'Times New Roman', serif; }
     .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .outer { animation: turn 60s linear infinite; }
-    .inner { animation: turn 40s linear infinite reverse; }
-    .ribbon { fill: none; stroke: url(#energy); stroke-linecap: round; stroke-dasharray: 260 140; animation: flow 11s linear infinite; }
-    .r2 { animation-duration: 14s; animation-direction: reverse; }
-    .r3 { animation-duration: 9s; }
-    .ember { fill: #A30D2C; opacity: 0; animation: rise 7s ease-in infinite; }
+    .mono { font-family: 'Courier New', Courier, monospace; }
+    .flow { fill: none; stroke: url(#energy); stroke-linecap: round; stroke-dasharray: 240 180; animation: flow 10s linear infinite; }
+    .f2 { animation-duration: 13s; animation-direction: reverse; stroke-dasharray: 180 240; }
+    .f3 { animation-duration: 8s; stroke-dasharray: 140 260; }
     .aura { animation: breathe 6s ease-in-out infinite; }
-    .ghost { fill: #C4173C; opacity: 0; animation: flicker 8s linear infinite; }
-    @keyframes turn { to { transform: rotate(360deg); } }
-    @keyframes flow { to { stroke-dashoffset: -400; } }
+    .flash { opacity: 0.10; animation: hit 5.8s ease-in-out infinite; }
+    .bob { animation: bob 4.2s ease-in-out infinite alternate; }
+    .ember { opacity: 0; animation: rise 7s linear infinite; }
+    .spark { opacity: 0.25; animation: twinkle 2.6s ease-in-out infinite; }
+    .footer { animation: breathe 3.6s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -420; } }
+    @keyframes breathe { 50% { opacity: 0.62; } }
+    @keyframes hit {
+      0%, 6% { opacity: 0.10; }
+      14% { opacity: 1; }
+      38% { opacity: 1; }
+      52%, 100% { opacity: 0.10; }
+    }
+    @keyframes bob { from { transform: translateY(-4px); } to { transform: translateY(5px); } }
     @keyframes rise {
       0% { transform: translateY(0); opacity: 0; }
-      20% { opacity: 0.8; }
-      100% { transform: translateY(-190px); opacity: 0; }
+      15% { opacity: 0.9; }
+      100% { transform: translateY(-250px); opacity: 0; }
     }
-    @keyframes breathe { 50% { opacity: 0.65; } }
-    @keyframes flicker {
-      0%, 92%, 96%, 100% { opacity: 0; transform: translate(0, 0); }
-      92.5%, 95.5% { opacity: 0.6; transform: translate(-7px, 2px); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      * { animation: none !important; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; transform: scale(0.7); }
+      50% { opacity: 1; transform: scale(1.15); }
     }
   </style>
 
   <g clip-path="url(#frame)">
-    <rect width="1200" height="420" fill="#FBF3F4"/>
-    <ellipse class="aura" cx="600" cy="210" rx="520" ry="260" fill="url(#aura)"/>
+    <rect width="1200" height="450" fill="url(#bgGrad)"/>
+    <rect width="1200" height="450" fill="url(#hexPat)" opacity="0.10"/>
+    <ellipse class="aura" cx="600" cy="205" rx="530" ry="255" fill="url(#aura)"/>
 
-    <path class="ribbon" stroke-width="2.5" d="M-40 330 C180 250 300 400 520 320 S900 210 1240 300"/>
-    <path class="ribbon r2" stroke-width="1.5" d="M-40 110 C200 190 340 30 600 80 S980 190 1240 90"/>
-    <path class="ribbon r3" stroke-width="1" d="M-40 360 C260 420 420 290 700 350 S1040 390 1240 240"/>
+    <!-- drifting energy wisps -->
+    <path class="flow" stroke-width="2.6" d="M-40 360 C180 270 300 430 520 350 S900 240 1240 330"/>
+    <path class="flow f2" stroke-width="1.6" d="M-40 110 C200 190 340 30 600 80 S980 190 1240 90"/>
+    <path class="flow f3" stroke-width="1.2" d="M-40 392 C260 450 420 320 700 380 S1040 420 1240 270"/>
 
-    <g transform="translate(600 210)">
-      <g class="outer">
-        <circle r="198" fill="none" stroke="#A30D2C" stroke-width="1.5" opacity="0.7"/>
-        <circle r="174" fill="none" stroke="#A30D2C" stroke-width="0.8" stroke-dasharray="3 9" opacity="0.7"/>
-        <g class="serif" font-size="22" fill="#A30D2C" text-anchor="middle">
-          <text transform="rotate(0)" y="-179">{ }</text>
-          <text transform="rotate(30)" y="-179">;</text>
-          <text transform="rotate(60)" y="-179">&lt; &gt;</text>
-          <text transform="rotate(90)" y="-179">✦</text>
-          <text transform="rotate(120)" y="-179">( )</text>
-          <text transform="rotate(150)" y="-179">=&gt;</text>
-          <text transform="rotate(180)" y="-179">[ ]</text>
-          <text transform="rotate(210)" y="-179">;</text>
-          <text transform="rotate(240)" y="-179">&lt;/&gt;</text>
-          <text transform="rotate(270)" y="-179">✦</text>
-          <text transform="rotate(300)" y="-179">{ }</text>
-          <text transform="rotate(330)" y="-179">#</text>
+    <!-- magic circle (rotating) -->
+    <g transform="translate(600 200)">
+      <g opacity="0.75">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="38s" repeatCount="indefinite"/>
+        <circle r="180" fill="none" stroke="#c9143a" stroke-width="2"/>
+        <circle r="158" fill="none" stroke="#ff5c77" stroke-width="1" stroke-dasharray="3 9"/>
+        <g class="mono" fill="#ff5c77" text-anchor="middle">
+      <text transform="rotate(0) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">{ }</text>
+      <text transform="rotate(30) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">;</text>
+      <text transform="rotate(60) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">&lt; &gt;</text>
+      <text transform="rotate(90) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">=&gt;</text>
+      <text transform="rotate(120) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">[ ]</text>
+      <text transform="rotate(150) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">#</text>
+      <text transform="rotate(180) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">&lt;/&gt;</text>
+      <text transform="rotate(210) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">0x</text>
+      <text transform="rotate(240) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">&amp;&amp;</text>
+      <text transform="rotate(270) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">||</text>
+      <text transform="rotate(300) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">()</text>
+      <text transform="rotate(330) translate(0,-152)" font-size="17" fill="#ff5c77" text-anchor="middle">::</text>
         </g>
       </g>
-      <g class="inner" fill="none" stroke="#A30D2C" opacity="0.35">
-        <circle r="148" stroke-width="1"/>
-        <path stroke-width="1" d="M0 -148 L128 74 L-128 74 Z M0 148 L-128 -74 L128 -74 Z"/>
-        <circle r="74" stroke-width="0.8" stroke-dasharray="14 8"/>
+      <g fill="none" stroke="#c9143a" opacity="0.55">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="26s" repeatCount="indefinite"/>
+        <circle r="132" stroke-width="1.2"/>
+        <circle r="74" stroke-width="0.9" stroke-dasharray="14 8"/>
+        <path stroke-width="1.2" d="M0 -132 L114 66 L-114 66 Z M0 132 L-114 -66 L114 -66 Z"/>
       </g>
     </g>
 
-    <ellipse cx="600" cy="214" rx="360" ry="112" fill="url(#shade)"/>
+    <ellipse cx="600" cy="205" rx="460" ry="128" fill="url(#shade)"/>
 
-    <g>
-      <circle class="ember" cx="170" cy="380" r="2.5"/>
-      <circle class="ember" cx="270" cy="340" r="1.5" style="animation-delay:-2s"/>
-      <circle class="ember" cx="360" cy="400" r="3" style="animation-delay:-4s"/>
-      <circle class="ember" cx="470" cy="390" r="2" style="animation-delay:-1s"/>
-      <circle class="ember" cx="730" cy="395" r="2" style="animation-delay:-5s"/>
-      <circle class="ember" cx="845" cy="370" r="3" style="animation-delay:-3s"/>
-      <circle class="ember" cx="930" cy="405" r="1.5" style="animation-delay:-6s"/>
-      <circle class="ember" cx="1040" cy="350" r="2.5" style="animation-delay:-2.5s"/>
+    <!-- rising embers -->
+    <circle class="ember" cx="90" cy="420" r="2.4" fill="#d7143a" style="animation-duration:6.2s;animation-delay:-0.4s"/>
+    <circle class="ember" cx="180" cy="436" r="1.6" fill="#d7143a" style="animation-duration:7.4s;animation-delay:-2.2s"/>
+    <circle class="ember" cx="285" cy="428" r="2.2" fill="#d7143a" style="animation-duration:6.8s;animation-delay:-4.0s"/>
+    <circle class="ember" cx="380" cy="440" r="1.5" fill="#d7143a" style="animation-duration:8.0s;animation-delay:-5.3s"/>
+    <circle class="ember" cx="470" cy="430" r="2.6" fill="#d7143a" style="animation-duration:6.0s;animation-delay:-1.2s"/>
+    <circle class="ember" cx="560" cy="442" r="1.8" fill="#d7143a" style="animation-duration:7.1s;animation-delay:-3.4s"/>
+    <circle class="ember" cx="660" cy="438" r="2.2" fill="#d7143a" style="animation-duration:6.6s;animation-delay:-5.8s"/>
+    <circle class="ember" cx="760" cy="428" r="1.6" fill="#d7143a" style="animation-duration:7.8s;animation-delay:-2.8s"/>
+    <circle class="ember" cx="855" cy="440" r="2.4" fill="#d7143a" style="animation-duration:6.4s;animation-delay:-0.9s"/>
+    <circle class="ember" cx="950" cy="430" r="1.7" fill="#d7143a" style="animation-duration:7.3s;animation-delay:-4.7s"/>
+    <circle class="ember" cx="1050" cy="438" r="2.5" fill="#d7143a" style="animation-duration:6.1s;animation-delay:-1.8s"/>
+    <circle class="ember" cx="1130" cy="424" r="1.6" fill="#d7143a" style="animation-duration:7.7s;animation-delay:-3.9s"/>
+    <circle class="ember" cx="140" cy="300" r="1.4" fill="#d7143a" style="animation-duration:8.4s;animation-delay:-6.2s"/>
+    <circle class="ember" cx="1080" cy="310" r="1.8" fill="#d7143a" style="animation-duration:8.8s;animation-delay:-5.1s"/>
+
+    <!-- sparkles -->
+    <path class="spark" d="M300 60.0 L302.6 67.4 L310.0 70 L302.6 72.6 L300 80.0 L297.4 72.6 L290.0 70 L297.4 67.4 Z" fill="#d7143a" style="animation-delay:0.0s"/>
+    <path class="spark" d="M880 84.0 L882.08 89.92 L888.0 92 L882.08 94.08 L880 100.0 L877.92 94.08 L872.0 92 L877.92 89.92 Z" fill="#d7143a" style="animation-delay:1.3s"/>
+    <path class="spark" d="M150 183.0 L151.82 188.18 L157.0 190 L151.82 191.82 L150 197.0 L148.18 191.82 L143.0 190 L148.18 188.18 Z" fill="#d7143a" style="animation-delay:0.6s"/>
+    <path class="spark" d="M1040 200.0 L1042.6 207.4 L1050.0 210 L1042.6 212.6 L1040 220.0 L1037.4 212.6 L1030.0 210 L1037.4 207.4 Z" fill="#d7143a" style="animation-delay:1.9s"/>
+    <path class="spark" d="M390 373.0 L391.82 378.18 L397.0 380 L391.82 381.82 L390 387.0 L388.18 381.82 L383.0 380 L388.18 378.18 Z" fill="#d7143a" style="animation-delay:2.4s"/>
+    <path class="spark" d="M835 363.0 L837.34 369.66 L844.0 372 L837.34 374.34 L835 381.0 L832.66 374.34 L826.0 372 L832.66 369.66 Z" fill="#d7143a" style="animation-delay:1.1s"/>
+    <path class="spark" d="M600 386.0 L601.56 390.44 L606.0 392 L601.56 393.56 L600 398.0 L598.44 393.56 L594.0 392 L598.44 390.44 Z" fill="#d7143a" style="animation-delay:0.4s"/>
+
+    <!-- floating crown -->
+    <g transform="translate(600 54)" filter="url(#crownGlow)">
+      <g class="bob">
+        <path d="M-56 22 L-64 -24 L-32 -6 L0 -40 L32 -6 L64 -24 L56 22 Q0 38 -56 22 Z" fill="url(#crownGrad)" stroke="#7c0d24" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="-64" cy="-24" r="5.5" fill="#ff8fa3" stroke="#7c0d24" stroke-width="1.6"/>
+        <circle cx="0" cy="-40" r="6.5" fill="#ff8fa3" stroke="#7c0d24" stroke-width="1.6"/>
+        <circle cx="64" cy="-24" r="5.5" fill="#ff8fa3" stroke="#7c0d24" stroke-width="1.6"/>
+        <path d="M-44 12 Q0 26 44 12" fill="none" stroke="#7c0d24" stroke-width="2" opacity=".75"/>
+        <polygon points="0,-8 10,4 0,16 -10,4" fill="#ff8fa3" stroke="#7c0d24" stroke-width="1.6"/>
+      </g>
     </g>
 
-    <g class="serif" font-size="96" text-anchor="middle">
-      <text class="ghost" x="600" y="226">Aakanksha</text>
-      <text x="600" y="226" fill="#2A0710">Aakanksha</text>
+    <!-- name tiles: dim base + staggered glowing overlay -->
+    <g class="serif">
+    <rect x="280" y="158" width="64" height="72" rx="13" fill="url(#tileDim)" stroke="#e8aab5" stroke-width="2"/>
+    <text x="312" y="209" font-size="44" font-weight="700" fill="#b5707f" text-anchor="middle">A</text>
+    <rect x="352" y="158" width="64" height="72" rx="13" fill="url(#tileDim)" stroke="#e8aab5" stroke-width="2"/>
+    <text x="384" y="209" font-size="44" font-weight="700" fill="#b5707f" text-anchor="middle">A</text>
+    <rect x="424" y="158" width="64" height="72" rx="13" fill="url(#tileDim)" stroke="#e8aab5" stroke-width="2"/>
+    <text x="456" y="209" font-size="44" font-weight="700" fill="#b5707f" text-anchor="middle">K</text>
+    <rect x="496" y="158" width="64" height="72" rx="13" fill="url(#tileDim)" stroke="#e8aab5" stroke-width="2"/>
+    <text x="528" y="209" font-size="44" font-weight="700" fill="#b5707f" text-anchor="middle">A</text>
+    <rect x="568" y="158" width="64" height="72" rx="13" fill="url(#tileDim)" stroke="#e8aab5" stroke-width="2"/>
+    <text x="600" y="209" font-size="44" font-weight="700" fill="#b5707f" text-anchor="middle">N</text>
+    <rect x="640" y="158" width="64" height="72" rx="13" fill="url(#tileDim)" stroke="#e8aab5" stroke-width="2"/>
+    <text x="672" y="209" font-size="44" font-weight="700" fill="#b5707f" text-anchor="middle">K</text>
+    <rect x="712" y="158" width="64" height="72" rx="13" fill="url(#tileDim)" stroke="#e8aab5" stroke-width="2"/>
+    <text x="744" y="209" font-size="44" font-weight="700" fill="#b5707f" text-anchor="middle">S</text>
+    <rect x="784" y="158" width="64" height="72" rx="13" fill="url(#tileDim)" stroke="#e8aab5" stroke-width="2"/>
+    <text x="816" y="209" font-size="44" font-weight="700" fill="#b5707f" text-anchor="middle">H</text>
+    <rect x="856" y="158" width="64" height="72" rx="13" fill="url(#tileDim)" stroke="#e8aab5" stroke-width="2"/>
+    <text x="888" y="209" font-size="44" font-weight="700" fill="#b5707f" text-anchor="middle">A</text>
     </g>
-    <path d="M420 254 H780" stroke="url(#energy)" stroke-width="2"/>
-    <text class="sans" x="600" y="300" font-size="32" fill="#C4173C" text-anchor="middle">CS student · Web &amp; Game Developer</text>
+    <g class="serif" filter="url(#tileGlow)">
+    <g class="flash" style="animation-delay:0.0s"><rect x="280" y="158" width="64" height="72" rx="13" fill="url(#tileBright)" stroke="#ffffff" stroke-width="2.5"/><text x="312" y="209" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">A</text></g>
+    <g class="flash" style="animation-delay:0.36s"><rect x="352" y="158" width="64" height="72" rx="13" fill="url(#tileBright)" stroke="#ffffff" stroke-width="2.5"/><text x="384" y="209" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">A</text></g>
+    <g class="flash" style="animation-delay:0.72s"><rect x="424" y="158" width="64" height="72" rx="13" fill="url(#tileBright)" stroke="#ffffff" stroke-width="2.5"/><text x="456" y="209" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">K</text></g>
+    <g class="flash" style="animation-delay:1.08s"><rect x="496" y="158" width="64" height="72" rx="13" fill="url(#tileBright)" stroke="#ffffff" stroke-width="2.5"/><text x="528" y="209" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">A</text></g>
+    <g class="flash" style="animation-delay:1.44s"><rect x="568" y="158" width="64" height="72" rx="13" fill="url(#tileBright)" stroke="#ffffff" stroke-width="2.5"/><text x="600" y="209" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">N</text></g>
+    <g class="flash" style="animation-delay:1.8s"><rect x="640" y="158" width="64" height="72" rx="13" fill="url(#tileBright)" stroke="#ffffff" stroke-width="2.5"/><text x="672" y="209" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">K</text></g>
+    <g class="flash" style="animation-delay:2.16s"><rect x="712" y="158" width="64" height="72" rx="13" fill="url(#tileBright)" stroke="#ffffff" stroke-width="2.5"/><text x="744" y="209" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">S</text></g>
+    <g class="flash" style="animation-delay:2.52s"><rect x="784" y="158" width="64" height="72" rx="13" fill="url(#tileBright)" stroke="#ffffff" stroke-width="2.5"/><text x="816" y="209" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">H</text></g>
+    <g class="flash" style="animation-delay:2.88s"><rect x="856" y="158" width="64" height="72" rx="13" fill="url(#tileBright)" stroke="#ffffff" stroke-width="2.5"/><text x="888" y="209" font-size="44" font-weight="700" fill="#ffffff" text-anchor="middle">A</text></g>
+    </g>
+
+    <!-- role -->
+    <text class="sans" x="600" y="288" font-size="27" font-weight="600" fill="#a30d2c" text-anchor="middle" letter-spacing="0.5">CS student · Web &amp; Game Developer</text>
+
+    <!-- tagline pill -->
+    <rect x="357" y="306" width="486" height="42" rx="21" fill="#ffffff" stroke="#d7143a" stroke-width="1.6"/>
+    <text class="mono" x="600" y="333" font-size="15" font-weight="700" fill="#8f0d28" text-anchor="middle" letter-spacing="1.6">⬡  SCARLET WITCH · CODING THE MULTIVERSE  ⬡</text>
+
+    <!-- footer line -->
+    <text class="mono footer" x="600" y="400" font-size="15" fill="#a30d2c" text-anchor="middle" letter-spacing="6">✦  REALITY IS REWRITABLE  ✦</text>
   </g>
 </svg>

@@ -1,1 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60" role="img" aria-labelledby="title">  <title id="title">Crimson energy divider</title>  <defs>    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">      <stop offset="0" stop-color="#D7143A" stop-opacity="0"/>      <stop offset="0.3" stop-color="#D7143A"/>      <stop offset="0.7" stop-color="#D7143A"/>      <stop offset="1" stop-color="#D7143A" stop-opacity="0"/>    </linearGradient>  </defs>  <style>    .wave { fill: none; stroke: url(#fade); stroke-linecap: round; stroke-dasharray: 180 60; animation: flow 9s linear infinite; }    .second { opacity: 0.55; animation-duration: 13s; animation-direction: reverse; }    .core { animation: pulse 4s ease-in-out infinite; }    @keyframes flow { to { stroke-dashoffset: -480; } }    @keyframes pulse { 50% { opacity: 0.45; } }    @media (prefers-reduced-motion: reduce) {      * { animation: none !important; }    }  </style><path class="wave" stroke-width="2" d="M0 30 C100 8 200 52 300 30 S480 12 560 30"/>  <path class="wave" stroke-width="2" d="M640 30 C720 48 800 8 900 30 S1100 52 1200 30"/>  <path class="wave second" stroke-width="1" d="M0 30 C110 52 210 8 310 30 S480 48 560 30"/>  <path class="wave second" stroke-width="1" d="M640 30 C720 12 810 52 910 30 S1100 8 1200 30"/><g transform="translate(600 30)" fill="none" stroke="#D7143A">    <circle r="22" stroke-width="1" stroke-dasharray="3 6"/>    <path class="core" fill="#D7143A" stroke="none" d="M0 -15 L4 -4 L15 0 L4 4 L0 15 L-4 4 L-15 0 L-4 -4 Z"/>  </g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="Animated chaos magic divider">
+  <defs>
+    <linearGradient id="lineL" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d7143a" stop-opacity="0"/>
+      <stop offset="0.75" stop-color="#ff2d55" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ff8fa3" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="lineR" x1="600" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff8fa3" stop-opacity="0.95"/>
+      <stop offset="0.25" stop-color="#ff2d55" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#d7143a" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-200%" width="220%" height="500%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#ff2d55" flood-opacity="0.9"/>
+    </filter>
+    <filter id="soft" x="-60%" y="-200%" width="220%" height="500%">
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#ff5c77" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  <style>
+    .pulse { animation: pulse 3s ease-in-out infinite; }
+    .spin { animation: spin 14s linear infinite; transform-origin: 600px 22px; }
+    @keyframes pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+  <line x1="20" y1="22" x2="560" y2="22" stroke="url(#lineL)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="640" y1="22" x2="1180" y2="22" stroke="url(#lineR)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- travelling sparks on the lines -->
+  <g filter="url(#soft)">
+    <circle r="3" cy="22" fill="#ffd6e0">
+      <animate attributeName="cx" values="120;560;120" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3" cy="22" fill="#ffd6e0">
+      <animate attributeName="cx" values="1080;640;1080" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- centre sigil -->
+  <g transform="translate(600 22)" filter="url(#glow)">
+    <g class="spin">
+      <polygon points="0,-15 13,-7.5 13,7.5 0,15 -13,7.5 -13,-7.5" fill="#1a0610" stroke="#ff5c77" stroke-width="1.8"/>
+      <polygon points="0,-9 7.8,-4.5 7.8,4.5 0,9 -7.8,4.5 -7.8,-4.5" fill="none" stroke="#ff8fa3" stroke-width="1.2" opacity=".8"/>
+    </g>
+    <path class="pulse" d="M0 -18 L0 -11 M0 18 L0 11 M-20 0 L-13 0 M20 0 L13 0" stroke="#ffd6e0" stroke-width="1.6" stroke-linecap="round"/>
+    <circle r="3" fill="#ffd6e0" class="pulse"/>
+  </g>
+  <circle cx="570" cy="22" r="2.2" fill="#ff8fa3" class="pulse"/>
+  <circle cx="630" cy="22" r="2.2" fill="#ff8fa3" class="pulse" style="animation-delay:.4s"/>
+  <circle cx="548" cy="22" r="1.5" fill="#ff5c77" class="pulse" style="animation-delay:.8s"/>
+  <circle cx="652" cy="22" r="1.5" fill="#ff5c77" class="pulse" style="animation-delay:1.2s"/>
+</svg>
