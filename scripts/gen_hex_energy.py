@@ -24,6 +24,8 @@ import urllib.request
 from datetime import date, timedelta
 from pathlib import Path
 
+from hud_common import base_style, chrome
+
 USERNAME = "Aakanksha-m12"
 API_URL = f"https://github-contributions-api.jogruber.de/v4/{USERNAME}?y=last"
 GRAPHQL_URL = "https://api.github.com/graphql"
@@ -72,9 +74,9 @@ OUTPUTS = {
 # Layout
 # ---------------------------------------------------------------------------
 WIDTH = 1200
-HEIGHT = 320
+HEIGHT = 340
 GRID_LEFT = 96
-GRID_TOP = 112
+GRID_TOP = 138
 CELL = 14
 GAP = 5
 PITCH = CELL + GAP
@@ -372,7 +374,7 @@ def render_svg(palette: dict, days: list[dict], total: int, includes_private: bo
         )
 
     # --- legend ------------------------------------------------------------
-    legend_y = grid_bottom + 40
+    legend_y = grid_bottom + 38
     legend_cells: list[str] = []
     lx = GRID_LEFT + 42
     for index, fill in enumerate(palette["cells"]):
@@ -424,30 +426,30 @@ def render_svg(palette: dict, days: list[dict], total: int, includes_private: bo
     <clipPath id="frame">
       <rect x="0.75" y="0.75" width="{WIDTH - 1.5}" height="{HEIGHT - 1.5}" rx="17"/>
     </clipPath>
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="{palette["glow"]}" fill-opacity="0.12"/>
+    </pattern>
   </defs>
   <style>
-    .mono {{ font-family: {FONT_MONO}; }}
-    .serif {{ font-family: {FONT_SERIF}; }}
-    .sans {{ font-family: {FONT_SANS}; }}
+    {base_style(f'''
     .label {{ fill: {palette["labels"]}; }}
     .ember {{ animation: ember 4.6s ease-in-out infinite; }}
     @keyframes ember {{
       0%, 100% {{ opacity: 0.72; }}
       50% {{ opacity: 1; }}
     }}
-    @media (prefers-reduced-motion: reduce) {{
-      .ember {{ animation: none; opacity: 1; }}
-    }}
+    ''')}
   </style>
 
   <g clip-path="url(#frame)">
     <rect width="{WIDTH}" height="{HEIGHT}" fill="url(#bg)"/>
     <rect width="{WIDTH}" height="{HEIGHT}" fill="url(#glow)"/>
+    <rect width="{WIDTH}" height="{HEIGHT}" fill="url(#dotGrid)"/>
 
     <!-- header -->
-    <text x="64" y="57" class="mono" font-size="18" font-weight="700" fill="{palette["title"]}" letter-spacing="2.6">✦ HEX ENERGY</text>
-    <text x="1136" y="60" text-anchor="end" class="sans" font-size="14" fill="{palette["muted"]}"><tspan class="serif" font-size="42" font-weight="700" fill="{palette["total"]}">{total}</tspan><tspan dx="9">{scope}{plural} in the last year</tspan></text>
-    <rect x="64" y="78" width="1072" height="1" fill="url(#hairline)" opacity="0.55"/>
+    <text x="64" y="87" class="mono" font-size="18" font-weight="700" fill="{palette["title"]}" letter-spacing="2.6">✦ HEX ENERGY</text>
+    <text x="1136" y="90" text-anchor="end" class="sans" font-size="14" fill="{palette["muted"]}"><tspan class="serif" font-size="42" font-weight="700" fill="{palette["total"]}">{total}</tspan><tspan dx="9">{scope}{plural} in the last year</tspan></text>
+    <rect x="64" y="104" width="1072" height="1" fill="url(#hairline)" opacity="0.55"/>
 
     <!-- month + weekday labels -->
 {chr(10).join(month_labels)}
@@ -464,6 +466,7 @@ def render_svg(palette: dict, days: list[dict], total: int, includes_private: bo
 {chr(10).join(legend_cells)}
     <text x="{lx + 5 * 19 + 2}" y="{legend_y}" class="mono" font-size="10.5" fill="{palette["footer"]}" letter-spacing="1.2">MORE</text>
     <text x="1136" y="{legend_y}" text-anchor="end" class="mono" font-size="10.5" fill="{palette["footer"]}" letter-spacing="1.8">✦ EVERY COMMIT LEAVES A MARK</text>
+    {chrome(WIDTH, "HEX_ENERGY.LOG", "365 DAYS")}
   </g>
   <rect x="0.75" y="0.75" width="{WIDTH - 1.5}" height="{HEIGHT - 1.5}" rx="17" fill="none" stroke="{palette["frame_stroke"]}" stroke-width="1.5"/>
 </svg>

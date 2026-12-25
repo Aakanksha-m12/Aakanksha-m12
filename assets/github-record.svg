@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">GitHub record — @Aakanksha-m12</title>
+  <desc id="svgDesc">GitHub record for Aakanksha-m12: 79 public contributions in the last year, 21 active days, a longest streak of 7 days and 7 public repositories. Top languages: Java 68%, JavaScript 16%, CSS 9%, TypeScript 7%. A twelve-week activity bar chart appears alongside.</desc>
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#0D040A"/>
+      <stop offset="0.55" stop-color="#0A0308"/>
+      <stop offset="1" stop-color="#060205"/>
+    </linearGradient>
+    <radialGradient id="winGlow" cx="0.86" cy="0.08" r="0.8">
+      <stop offset="0" stop-color="#D7143A" stop-opacity="0.2"/>
+      <stop offset="0.55" stop-color="#8E112D" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#08030B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FF8FA3" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="winClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="498.5" rx="18"/>
+    </clipPath>
+    <linearGradient id="tileGrad" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#170913"/>
+      <stop offset="1" stop-color="#0B0309"/>
+    </linearGradient>
+    <linearGradient id="valueGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF7F9"/>
+      <stop offset="0.55" stop-color="#FFD6E0"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8E112D"/>
+      <stop offset="0.55" stop-color="#FF2D55"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <linearGradient id="weekGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF5C77"/>
+      <stop offset="1" stop-color="#7C0D24"/>
+    </linearGradient>
+    <linearGradient id="weekHot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE3EA"/>
+      <stop offset="0.5" stop-color="#FF8FA3"/>
+      <stop offset="1" stop-color="#FF2D55"/>
+    </linearGradient>
+    <filter id="numGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+  </defs>
+  <style>
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .blink { animation: hudBlink 1.18s steps(1, end) infinite; }
+    .pulse { animation: hudPulse 3.8s ease-in-out infinite; }
+    .spin { animation: hudSpin 70s linear infinite; }
+    .spin.rev { animation-direction: reverse; animation-duration: 46s; }
+    .dash { animation: hudDash 9s linear infinite; }
+    .float { animation: hudFloat 5.2s ease-in-out infinite; }
+    .ember { animation: hudEmber 6.5s ease-in infinite; }
+    @keyframes hudBlink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @keyframes hudPulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes hudSpin { to { transform: rotate(360deg); } }
+    @keyframes hudDash { to { stroke-dashoffset: -260; } }
+    @keyframes hudFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes hudEmber {
+      0% { transform: translateY(0); opacity: 0; }
+      18% { opacity: .9; }
+      100% { transform: translateY(-62px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+</style>
+<g clip-path="url(#winClip)">
+<rect width="1200" height="500" fill="url(#winBg)"/><rect width="1200" height="500" fill="url(#winGlow)"/><rect width="1200" height="500" fill="url(#dotGrid)"/>
+
+    <polygon points="1272.58,137 1160,202 1047.42,137 1047.42,7 1160,-58 1272.58,7" fill="none" stroke="#FF5C77" stroke-width="1" opacity="0.045"/>
+    <polygon points="155.26,505 60,560 -35.26,505 -35.26,395 60,340 155.26,395" fill="none" stroke="#FF8FA3" stroke-width="1" opacity="0.045"/>
+
+    <!-- handle row -->
+    <text x="48" y="88" class="mono" font-size="21" font-weight="700" letter-spacing="1.8" fill="#FFD6E0">@AAKANKSHA-M12</text>
+    <polygon points="265.8,77.6 269.2,81 265.8,84.4 262.4,81" fill="#FF5C77"/>
+    <text x="277.8" y="87" class="mono" font-size="12.4" letter-spacing="1.6" fill="#8A6473">SECURED BY GITHUB</text>
+    <text x="1152" y="88" text-anchor="end" class="mono" font-size="13" letter-spacing="1.2" fill="#FF8FA3">github.com/Aakanksha-m12</text>
+    <line x1="48" y1="102" x2="1152" y2="102" stroke="#2F0B18" stroke-width="1"/>
+    <line x1="48" y1="102" x2="128" y2="102" stroke="#FF5C77" stroke-width="1.4" opacity="0.75"/>
+
+    <!-- metric tiles -->
+    
+    <g>
+      <rect x="48" y="120" width="264" height="104" rx="13" fill="url(#tileGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="68" y="120" width="72" height="2.4" rx="1.2" fill="#FF2D55" opacity="0.9"/>
+      <text x="68" y="152" class="mono" font-size="11.6" letter-spacing="1.8" fill="#B58C9A">CONTRIBUTIONS · LAST YEAR</text>
+      <text x="68" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="#FF2D55" opacity="0.5" filter="url(#numGlow)">79</text>
+      <text x="68" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="url(#valueGrad)">79</text>
+      <text x="126.1" y="202" class="mono" font-size="11.6" letter-spacing="1.7" fill="#FF5C77">PUBLIC</text>
+    </g>
+    <g>
+      <rect x="328" y="120" width="264" height="104" rx="13" fill="url(#tileGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="348" y="120" width="72" height="2.4" rx="1.2" fill="#FF2D55" opacity="0.9"/>
+      <text x="348" y="152" class="mono" font-size="11.6" letter-spacing="1.8" fill="#B58C9A">ACTIVE DAYS</text>
+      <text x="348" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="#FF2D55" opacity="0.5" filter="url(#numGlow)">21</text>
+      <text x="348" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="url(#valueGrad)">21</text>
+      <text x="406.1" y="202" class="mono" font-size="11.6" letter-spacing="1.7" fill="#FF5C77">/ 365</text>
+    </g>
+    <g>
+      <rect x="608" y="120" width="264" height="104" rx="13" fill="url(#tileGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="628" y="120" width="72" height="2.4" rx="1.2" fill="#FF2D55" opacity="0.9"/>
+      <text x="628" y="152" class="mono" font-size="11.6" letter-spacing="1.8" fill="#B58C9A">LONGEST STREAK</text>
+      <text x="628" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="#FF2D55" opacity="0.5" filter="url(#numGlow)">7</text>
+      <text x="628" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="url(#valueGrad)">7</text>
+      <text x="662.8" y="202" class="mono" font-size="11.6" letter-spacing="1.7" fill="#FF5C77">DAYS</text>
+    </g>
+    <g>
+      <rect x="888" y="120" width="264" height="104" rx="13" fill="url(#tileGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="908" y="120" width="72" height="2.4" rx="1.2" fill="#FF2D55" opacity="0.9"/>
+      <text x="908" y="152" class="mono" font-size="11.6" letter-spacing="1.8" fill="#B58C9A">PUBLIC REPOS</text>
+      <text x="908" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="#FF2D55" opacity="0.5" filter="url(#numGlow)">7</text>
+      <text x="908" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="url(#valueGrad)">7</text>
+      <text x="942.8" y="202" class="mono" font-size="11.6" letter-spacing="1.7" fill="#FF5C77">LIVE</text>
+    </g>
+
+    <!-- top languages -->
+    <g>
+      <rect x="48" y="246" width="576" height="188" rx="13" fill="#0F050C" fill-opacity="0.9" stroke="#2D0B16" stroke-width="1.2"/>
+      <text x="68" y="272" class="mono" font-size="12.4" letter-spacing="2" fill="#FF5C77">TOP LANGUAGES</text>
+      <text x="604" y="272" text-anchor="end" class="mono" font-size="10.4" letter-spacing="1.4" fill="#8A6473">BY BYTES · FEATURED REPOS</text>
+      
+      <text x="68" y="306" class="mono" font-size="14" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">JAVA</text>
+      <rect x="206" y="295" width="336" height="12" rx="6" fill="#1D0A14"/>
+      <rect x="206" y="295" width="228.48" height="12" rx="6" fill="url(#barGrad)"/>
+      <rect x="206" y="295" width="3" height="12" rx="1.5" fill="#FFD6E0" opacity="0.75"/>
+      <text x="604" y="306" text-anchor="end" class="mono" font-size="14" font-weight="700" letter-spacing="0.6" fill="#FFD6E0">68%</text>
+      <text x="68" y="337" class="mono" font-size="14" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">JAVASCRIPT</text>
+      <rect x="206" y="326" width="336" height="12" rx="6" fill="#1D0A14"/>
+      <rect x="206" y="326" width="53.76" height="12" rx="6" fill="url(#barGrad)"/>
+      <rect x="206" y="326" width="3" height="12" rx="1.5" fill="#FFD6E0" opacity="0.75"/>
+      <text x="604" y="337" text-anchor="end" class="mono" font-size="14" font-weight="700" letter-spacing="0.6" fill="#FFD6E0">16%</text>
+      <text x="68" y="368" class="mono" font-size="14" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">CSS</text>
+      <rect x="206" y="357" width="336" height="12" rx="6" fill="#1D0A14"/>
+      <rect x="206" y="357" width="30.24" height="12" rx="6" fill="url(#barGrad)"/>
+      <rect x="206" y="357" width="3" height="12" rx="1.5" fill="#FFD6E0" opacity="0.75"/>
+      <text x="604" y="368" text-anchor="end" class="mono" font-size="14" font-weight="700" letter-spacing="0.6" fill="#FFD6E0">9%</text>
+      <text x="68" y="399" class="mono" font-size="14" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">TYPESCRIPT</text>
+      <rect x="206" y="388" width="336" height="12" rx="6" fill="#1D0A14"/>
+      <rect x="206" y="388" width="23.52" height="12" rx="6" fill="url(#barGrad)"/>
+      <rect x="206" y="388" width="3" height="12" rx="1.5" fill="#FFD6E0" opacity="0.75"/>
+      <text x="604" y="399" text-anchor="end" class="mono" font-size="14" font-weight="700" letter-spacing="0.6" fill="#FFD6E0">7%</text>
+      <text x="68" y="422" class="mono" font-size="10.4" letter-spacing="1.4" fill="#8A6473">SHARE OF 3,111,709 BYTES OF SOURCE</text>
+    </g>
+
+    <!-- weekly activity -->
+    <g>
+      <rect x="644" y="246" width="508" height="188" rx="13" fill="#0F050C" fill-opacity="0.9" stroke="#2D0B16" stroke-width="1.2"/>
+      <text x="648" y="272" class="mono" font-size="12.4" letter-spacing="2" fill="#FF5C77">WEEKLY ACTIVITY</text>
+      <text x="1132" y="272" text-anchor="end" class="mono" font-size="10.4" letter-spacing="1.4" fill="#8A6473">LAST 12 WEEKS</text>
+      <line x1="648" y1="404" x2="1148" y2="404" stroke="#3A0D1C" stroke-width="1"/>
+<line x1="648" y1="354" x2="1148" y2="354" stroke="#2A0B16" stroke-width="1" stroke-dasharray="2 6"/>
+<rect x="657.83" y="400" width="22" height="4" rx="5" fill="url(#weekGrad)" opacity="0.45"/>
+<rect x="699.5" y="400" width="22" height="4" rx="5" fill="url(#weekGrad)" opacity="0.45"/>
+<rect x="741.17" y="400" width="22" height="4" rx="5" fill="url(#weekGrad)" opacity="0.45"/>
+<rect x="782.83" y="400" width="22" height="4" rx="5" fill="url(#weekGrad)" opacity="0.45"/>
+<rect x="824.5" y="375.66" width="22" height="28.34" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="835.5" y="368.66" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">7</text>
+<rect x="866.17" y="400" width="22" height="4" rx="5" fill="url(#weekGrad)" opacity="0.45"/>
+<rect x="907.83" y="375.66" width="22" height="28.34" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="918.83" y="368.66" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">7</text>
+<rect x="949.5" y="388.76" width="22" height="15.24" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="960.5" y="381.76" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">2</text>
+<rect x="991.17" y="318" width="22" height="86" rx="5" fill="url(#weekHot)" opacity="0.95"/>
+<text x="1002.17" y="311" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">29</text>
+<rect x="1032.83" y="378.28" width="22" height="25.72" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="1043.83" y="371.28" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">6</text>
+<rect x="1074.5" y="391.38" width="22" height="12.62" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="1085.5" y="384.38" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">1</text>
+<rect x="1116.17" y="325.86" width="22" height="78.14" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="1127.17" y="318.86" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">26</text>
+<text x="648" y="421" class="mono" font-size="10.2" letter-spacing="1.3" fill="#8A6473">WEEK OF OCT 04</text>
+<text x="1148" y="421" text-anchor="end" class="mono" font-size="10.2" letter-spacing="1.3" fill="#8A6473">WEEK OF DEC 20</text>
+    </g>
+
+    <!-- footer -->
+    <line x1="48" y1="456" x2="1152" y2="456" stroke="#2F0B18" stroke-width="1"/>
+    <text x="48" y="478" class="mono" font-size="10.6" letter-spacing="1.5" fill="#B58C9A">UPDATED DEC 25, 2026 <tspan fill="#FF5C77">·</tspan> AUTO-SYNCED DAILY BY GITHUB ACTIONS</text>
+    <text x="1152" y="478" text-anchor="end" class="mono" font-size="10.6" letter-spacing="1.5" fill="#8A6473">SOURCE: GITHUB CONTRIBUTIONS + REST API</text>
+    
+
+    <rect x="0" y="0" width="1200" height="44" fill="#0A0308" opacity="0.72"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#2D0B16" stroke-width="1"/>
+    <circle cx="27" cy="22" r="4.6" fill="#FF2D55"/>
+    <circle cx="43" cy="22" r="4.6" fill="#A8123A"/>
+    <circle cx="59" cy="22" r="4.6" fill="#3D0B1A"/>
+    <text x="600" y="27" text-anchor="middle" class="mono" font-size="13" letter-spacing="2.2" fill="#D3AFBB">GITHUB RECORD</text>
+    <circle class="pulse" cx="1108.4" cy="22" r="3.1" fill="#FF8FA3"/>
+    <text x="1174" y="27" text-anchor="end" class="mono" font-size="12.5" letter-spacing="1.6" fill="#FF8FA3">SYNCED</text>
+
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="498.5" rx="18" fill="none" stroke="#63112B" stroke-width="1.5"/>
+</svg>

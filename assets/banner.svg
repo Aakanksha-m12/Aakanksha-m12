@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 322" width="1200" height="322" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">The Scarlet Way — manifesto</title>
+  <desc id="svgDesc">Manifesto banner: a serif italic quote reading “Chaos in the ideas, order in the code.” over a faint turning hex halo, followed by “Design like a sorceress · Ship like an engineer” and three principles: Think in systems, Design with intent, Ship real things.</desc>
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#0D040A"/>
+      <stop offset="0.55" stop-color="#0A0308"/>
+      <stop offset="1" stop-color="#060205"/>
+    </linearGradient>
+    <radialGradient id="winGlow" cx="0.5" cy="0.34" r="0.8">
+      <stop offset="0" stop-color="#D7143A" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#8E112D" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#08030B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FF8FA3" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="winClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="320.5" rx="18"/>
+    </clipPath>
+    <linearGradient id="quoteGrad" x1="300" y1="118" x2="900" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF7F9"/>
+      <stop offset="0.5" stop-color="#FFD6E0"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <linearGradient id="ornL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF5C77" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FF2D55" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="ornR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF2D55" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FF5C77" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="bannerGlow" cx="600" cy="150" r="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF2D55" stop-opacity="0.2"/>
+      <stop offset="0.6" stop-color="#8E112D" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#08030B" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="quoteGlow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .blink { animation: hudBlink 1.18s steps(1, end) infinite; }
+    .pulse { animation: hudPulse 3.8s ease-in-out infinite; }
+    .spin { animation: hudSpin 70s linear infinite; }
+    .spin.rev { animation-direction: reverse; animation-duration: 46s; }
+    .dash { animation: hudDash 9s linear infinite; }
+    .float { animation: hudFloat 5.2s ease-in-out infinite; }
+    .ember { animation: hudEmber 6.5s ease-in infinite; }
+    @keyframes hudBlink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @keyframes hudPulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes hudSpin { to { transform: rotate(360deg); } }
+    @keyframes hudDash { to { stroke-dashoffset: -260; } }
+    @keyframes hudFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes hudEmber {
+      0% { transform: translateY(0); opacity: 0; }
+      18% { opacity: .9; }
+      100% { transform: translateY(-62px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+
+    .quote { animation: quoteGlow 6.4s ease-in-out infinite; }
+    @keyframes quoteGlow { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.75; } }
+</style>
+<g clip-path="url(#winClip)">
+<rect width="1200" height="322" fill="url(#winBg)"/><rect width="1200" height="322" fill="url(#winGlow)"/><rect width="1200" height="322" fill="url(#dotGrid)"/>
+
+    <rect x="0" y="0" width="1200" height="322" fill="url(#bannerGlow)"/>
+    <g opacity="0.85">
+      <g transform="translate(600 150)">
+        <g class="spin" style="animation-duration:150s">
+          <circle r="270" fill="none" stroke="#FF2D55" stroke-width="1" opacity="0.12"/>
+          <circle r="236" fill="none" stroke="#FF5C77" stroke-width="1" stroke-dasharray="2 12" opacity="0.18"/>
+          <polygon points="245.95,142 0,284 -245.95,142 -245.95,-142 0,-284 245.95,-142" fill="none" stroke="#FF5C77" stroke-width="1" opacity="0.08"/>
+          <path d="M272 0L282 0M269.67 35.5L279.59 36.81M262.73 70.4L272.39 72.99M251.3 104.09L260.53 107.92M235.56 136L244.22 141M215.79 165.58L223.73 171.67M192.33 192.33L199.4 199.4M165.58 215.79L171.67 223.73M136 235.56L141 244.22M104.09 251.3L107.92 260.53M70.4 262.73L72.99 272.39M35.5 269.67L36.81 279.59M0 272L0 282M-35.5 269.67L-36.81 279.59M-70.4 262.73L-72.99 272.39M-104.09 251.3L-107.92 260.53M-136 235.56L-141 244.22M-165.58 215.79L-171.67 223.73M-192.33 192.33L-199.4 199.4M-215.79 165.58L-223.73 171.67M-235.56 136L-244.22 141M-251.3 104.09L-260.53 107.92M-262.73 70.4L-272.39 72.99M-269.67 35.5L-279.59 36.81M-272 0L-282 0M-269.67 -35.5L-279.59 -36.81M-262.73 -70.4L-272.39 -72.99M-251.3 -104.09L-260.53 -107.92M-235.56 -136L-244.22 -141M-215.79 -165.58L-223.73 -171.67M-192.33 -192.33L-199.4 -199.4M-165.58 -215.79L-171.67 -223.73M-136 -235.56L-141 -244.22M-104.09 -251.3L-107.92 -260.53M-70.4 -262.73L-72.99 -272.39M-35.5 -269.67L-36.81 -279.59M0 -272L0 -282M35.5 -269.67L36.81 -279.59M70.4 -262.73L72.99 -272.39M104.09 -251.3L107.92 -260.53M136 -235.56L141 -244.22M165.58 -215.79L171.67 -223.73M192.33 -192.33L199.4 -199.4M215.79 -165.58L223.73 -171.67M235.56 -136L244.22 -141M251.3 -104.09L260.53 -107.92M262.73 -70.4L272.39 -72.99M269.67 -35.5L279.59 -36.81" fill="none" stroke="#FF8FA3" stroke-width="1.1" opacity="0.2"/>
+        </g>
+      </g>
+    </g>
+    <polygon points="166.62,127 106,162 45.38,127 45.38,57 106,22 166.62,57" fill="none" stroke="#FF5C77" stroke-width="1" opacity="0.08"/>
+    <polygon points="1173.94,277 1096,322 1018.06,277 1018.06,187 1096,142 1173.94,187" fill="none" stroke="#FF8FA3" stroke-width="1" opacity="0.08"/>
+
+    <text x="600" y="86" text-anchor="middle" class="mono" font-size="13" letter-spacing="3.2" fill="#FF8FA3">// THE SCARLET WAY //</text>
+
+    <text x="600" y="158" text-anchor="middle" class="serif quote" font-style="italic" font-size="47" letter-spacing="0.4" fill="#FF2D55" opacity="0.5" filter="url(#quoteGlow)">“Chaos in the ideas, order in the code.”</text>
+    <text x="600" y="158" text-anchor="middle" class="serif" font-style="italic" font-size="47" letter-spacing="0.4" fill="url(#quoteGrad)">“Chaos in the ideas, order in the code.”</text>
+
+    <line x1="392" y1="190" x2="582" y2="190" stroke="url(#ornL)" stroke-width="1.3"/>
+    <line x1="618" y1="190" x2="808" y2="190" stroke="url(#ornR)" stroke-width="1.3"/>
+    <polygon points="600,184 606,190 600,196 594,190" fill="#FF8FA3"/>
+    <polygon points="600,187 603,190 600,193 597,190" fill="#FFD6E0"/>
+    <polygon points="578,188 580,190 578,192 576,190" fill="#FF5C77"/>
+    <polygon points="622,188 624,190 622,192 620,190" fill="#FF5C77"/>
+
+    <text x="600" y="222" text-anchor="middle" class="mono" font-size="13.5" letter-spacing="2.4" fill="#DEC4CC">DESIGN LIKE A SORCERESS  <tspan fill="#FF5C77">·</tspan>  SHIP LIKE AN ENGINEER</text>
+
+    <rect x="305.75" y="236" width="179.3" height="34" rx="17" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="395.4" y="257.68" text-anchor="middle" class="mono" font-size="13" letter-spacing="1.5" fill="#F0CAD4">THINK IN SYSTEMS</text><rect x="501.05" y="236" width="197.9" height="34" rx="17" fill="#2A0A18" stroke="#FF2D55" stroke-width="1.1"/><text x="600" y="257.68" text-anchor="middle" class="mono" font-size="13" letter-spacing="1.5" fill="#FFD6E0">DESIGN WITH INTENT</text><rect x="714.95" y="236" width="179.3" height="34" rx="17" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="804.6" y="257.68" text-anchor="middle" class="mono" font-size="13" letter-spacing="1.5" fill="#F0CAD4">SHIP REAL THINGS</text>
+
+    <g fill="none" stroke="#FF5C77" stroke-width="1.4" opacity="0.55" stroke-linecap="round">
+      <path d="M22 304v-10h10"/><path d="M1178 304v-10h-10"/>
+    </g>
+    <text x="44" y="301" class="mono" font-size="11" letter-spacing="1.8" fill="#8A6473">NO MAGIC REQUIRED — JUST CURIOSITY</text>
+    <text x="1156" y="301" text-anchor="end" class="mono" font-size="11" letter-spacing="1.8" fill="#8A6473">SCARLET_OS // MANIFESTO</text>
+
+
+    <rect x="0" y="0" width="1200" height="44" fill="#0A0308" opacity="0.72"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#2D0B16" stroke-width="1"/>
+    <circle cx="27" cy="22" r="4.6" fill="#FF2D55"/>
+    <circle cx="43" cy="22" r="4.6" fill="#A8123A"/>
+    <circle cx="59" cy="22" r="4.6" fill="#3D0B1A"/>
+    <text x="600" y="27" text-anchor="middle" class="mono" font-size="13" letter-spacing="2.2" fill="#D3AFBB">HEXES IN MOTION // MANIFESTO</text>
+    <circle class="pulse" cx="1074" cy="22" r="3.1" fill="#FF8FA3"/>
+    <text x="1174" y="27" text-anchor="end" class="mono" font-size="12.5" letter-spacing="1.6" fill="#FF8FA3">SCARLET_OS</text>
+
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="320.5" rx="18" fill="none" stroke="#63112B" stroke-width="1.5"/>
+</svg>

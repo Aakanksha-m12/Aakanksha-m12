@@ -1,0 +1,577 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 452" width="1200" height="452" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Tech stack — twelve tools in the Scarlet OS toolkit</title>
+  <desc id="svgDesc">Tech stack toolkit listing twelve tools as HUD cards: Java, Javascript, Typescript, Python, React, Vite, Html5, Css3, Spring Boot, Mysql, Git, Github.</desc>
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#0D040A"/>
+      <stop offset="0.55" stop-color="#0A0308"/>
+      <stop offset="1" stop-color="#060205"/>
+    </linearGradient>
+    <radialGradient id="winGlow" cx="0.86" cy="0.08" r="0.8">
+      <stop offset="0" stop-color="#D7143A" stop-opacity="0.2"/>
+      <stop offset="0.55" stop-color="#8E112D" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#08030B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FF8FA3" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="winClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="450.5" rx="18"/>
+    </clipPath>
+    <linearGradient id="iconGrad" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#FFF7F9"/>
+      <stop offset="0.45" stop-color="#FFD6E0"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#170913"/>
+      <stop offset="1" stop-color="#0C040A"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#240A16"/>
+      <stop offset="1" stop-color="#14060E"/>
+    </linearGradient>
+
+  </defs>
+  <style>
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .blink { animation: hudBlink 1.18s steps(1, end) infinite; }
+    .pulse { animation: hudPulse 3.8s ease-in-out infinite; }
+    .spin { animation: hudSpin 70s linear infinite; }
+    .spin.rev { animation-direction: reverse; animation-duration: 46s; }
+    .dash { animation: hudDash 9s linear infinite; }
+    .float { animation: hudFloat 5.2s ease-in-out infinite; }
+    .ember { animation: hudEmber 6.5s ease-in infinite; }
+    @keyframes hudBlink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @keyframes hudPulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes hudSpin { to { transform: rotate(360deg); } }
+    @keyframes hudDash { to { stroke-dashoffset: -260; } }
+    @keyframes hudFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes hudEmber {
+      0% { transform: translateY(0); opacity: 0; }
+      18% { opacity: .9; }
+      100% { transform: translateY(-62px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+</style>
+<g clip-path="url(#winClip)">
+<rect width="1200" height="452" fill="url(#winBg)"/><rect width="1200" height="452" fill="url(#winGlow)"/><rect width="1200" height="452" fill="url(#dotGrid)"/>
+
+    <polygon points="1223.92,120 1120,180 1016.08,120 1016.08,0 1120,-60 1223.92,0" fill="none" stroke="#FF5C77" stroke-width="1" opacity="0.05"/>
+    <polygon points="166.6,480 80,530 -6.6,480 -6.6,380 80,330 166.6,380" fill="none" stroke="#FF8FA3" stroke-width="1" opacity="0.05"/>
+
+    <text x="48" y="86" class="mono" font-size="13.5" letter-spacing="2.2" fill="#FF8FA3">[ TECH STACK // TOOLKIT ]</text>
+    <text x="1152" y="86" text-anchor="end" class="mono" font-size="11.6" letter-spacing="1.7" fill="#8A6473">LANGUAGES · FRONTEND · BACKEND · DATA · TOOLS</text>
+    <line x1="48" y1="96" x2="1152" y2="96" stroke="#2F0B18" stroke-width="1"/>
+    <line x1="48" y1="96" x2="128" y2="96" stroke="#FF5C77" stroke-width="1.4" opacity="0.75"/>
+    
+    <g>
+      <rect x="48" y="104" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="64" y="123" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M70 124 H116" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="79.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="87.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="142.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="146.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="154.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="71.5" y="158.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="158.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="75.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="79.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="111.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="142.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="111.5" y="142.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="146.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="111.5" y="146.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="111.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="154.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="111.5" y="154.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="99.5" y="158.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="107.5" y="158.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="103.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="296" y="132" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">01</text>
+      <text x="138" y="152" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">JAVA</text>
+      <text x="138" y="176" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">LANGUAGE · BACKEND</text>
+      <circle cx="292" cy="180" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+    <g>
+      <rect x="328" y="104" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="344" y="123" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M350 124 H396" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="359.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="363.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="367.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="363.5" y="142.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="363.5" y="146.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="363.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="363.5" y="154.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="351.5" y="158.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="363.5" y="158.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="355.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="359.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="379.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="387.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="391.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="375.5" y="142.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="375.5" y="146.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="379.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="387.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="391.5" y="154.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="391.5" y="158.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="375.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="379.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="387.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="576" y="132" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">02</text>
+      <text x="418" y="152" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">JAVASCRIPT</text>
+      <text x="418" y="176" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">LANGUAGE · WEB</text>
+      <circle cx="572" cy="180" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+    <g>
+      <rect x="608" y="104" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="624" y="123" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M630 124 H676" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="631.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="635.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="639.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="643.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="639.5" y="142.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="639.5" y="146.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="639.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="639.5" y="154.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="639.5" y="158.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="639.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="659.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="667.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="671.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="655.5" y="142.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="655.5" y="146.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="659.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="667.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="671.5" y="154.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="671.5" y="158.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="655.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="659.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="667.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="856" y="132" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">03</text>
+      <text x="698" y="152" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">TYPESCRIPT</text>
+      <text x="698" y="176" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">LANGUAGE · TYPES</text>
+      <circle cx="852" cy="180" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+    <g>
+      <rect x="888" y="104" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="904" y="123" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M910 124 H956" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="911.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="915.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="919.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="923.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="142.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="927.5" y="142.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="146.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="927.5" y="146.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="915.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="919.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="923.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="154.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="158.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="935.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="138.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="935.5" y="142.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="142.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="939.5" y="146.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="947.5" y="146.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="943.5" y="150.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="943.5" y="154.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="943.5" y="158.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="943.5" y="162.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="1136" y="132" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">04</text>
+      <text x="978" y="152" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">PYTHON</text>
+      <text x="978" y="176" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">LANGUAGE · SCRIPTING</text>
+      <circle cx="1132" cy="180" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+    <g>
+      <rect x="48" y="214" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="64" y="233" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M70 234 H116" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="71.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="75.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="79.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="71.5" y="252.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="87.5" y="252.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="71.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="87.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="71.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="75.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="79.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="71.5" y="264.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="79.5" y="264.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="71.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="71.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="87.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="99.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="103.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="107.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="111.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="252.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="99.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="103.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="107.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="264.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="99.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="103.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="107.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="111.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="296" y="242" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">05</text>
+      <text x="138" y="262" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">REACT</text>
+      <text x="138" y="286" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">FRONTEND · UI</text>
+      <circle cx="292" cy="290" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+    <g>
+      <rect x="328" y="214" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="344" y="233" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M350 234 H396" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="351.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="367.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="351.5" y="252.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="367.5" y="252.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="351.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="367.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="351.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="367.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="351.5" y="264.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="367.5" y="264.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="355.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="363.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="359.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="375.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="379.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="387.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="391.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="252.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="264.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="375.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="379.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="387.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="391.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="576" y="242" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">06</text>
+      <text x="418" y="262" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">VITE</text>
+      <text x="418" y="286" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">FRONTEND · BUILD</text>
+      <circle cx="572" cy="290" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+    <g>
+      <rect x="608" y="214" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="624" y="233" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M630 234 H676" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="631.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="631.5" y="252.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="252.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="631.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="631.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="635.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="639.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="643.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="631.5" y="264.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="264.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="631.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="631.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="655.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="659.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="667.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="671.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="655.5" y="252.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="655.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="659.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="667.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="671.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="671.5" y="264.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="655.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="671.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="659.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="667.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="856" y="242" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">07</text>
+      <text x="698" y="262" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">HTML5</text>
+      <text x="698" y="286" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">FRONTEND · MARKUP</text>
+      <circle cx="852" cy="290" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+    <g>
+      <rect x="888" y="214" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="904" y="233" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M910 234 H956" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="915.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="919.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="923.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="927.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="252.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="264.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="915.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="919.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="923.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="927.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="935.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="939.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="943.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="947.5" y="248.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="252.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="256.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="939.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="943.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="947.5" y="260.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="264.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="268.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="935.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="939.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="943.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="947.5" y="272.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="1136" y="242" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">08</text>
+      <text x="978" y="262" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">CSS3</text>
+      <text x="978" y="286" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">FRONTEND · STYLE</text>
+      <circle cx="1132" cy="290" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+    <g>
+      <rect x="48" y="324" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="64" y="343" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M70 344 H116" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="75.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="79.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="87.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="71.5" y="362.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="71.5" y="366.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="75.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="79.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="87.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="87.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="71.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="75.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="79.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="83.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="99.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="103.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="107.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="362.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="111.5" y="362.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="366.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="111.5" y="366.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="99.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="103.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="107.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="111.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="111.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="95.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="99.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="103.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="107.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="296" y="352" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">09</text>
+      <text x="138" y="372" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">SPRING BOOT</text>
+      <text x="138" y="396" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">BACKEND · APIS</text>
+      <circle cx="292" cy="400" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+    <g>
+      <rect x="328" y="324" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="344" y="343" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M350 344 H396" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="355.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="359.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="363.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="367.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="351.5" y="362.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="351.5" y="366.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="355.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="359.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="363.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="367.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="367.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="351.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="355.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="359.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="363.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="379.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="387.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="375.5" y="362.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="391.5" y="362.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="375.5" y="366.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="391.5" y="366.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="375.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="391.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="375.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="391.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="375.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="387.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="379.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="383.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="391.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="576" y="352" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">10</text>
+      <text x="418" y="372" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">MYSQL</text>
+      <text x="418" y="396" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">DATA · STORAGE</text>
+      <circle cx="572" cy="400" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+    <g>
+      <rect x="608" y="324" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="624" y="343" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M630 344 H676" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="635.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="639.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="643.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="631.5" y="362.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="631.5" y="366.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="631.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="643.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="631.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="631.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="635.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="639.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="643.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="647.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="655.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="659.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="667.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="671.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="362.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="366.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="655.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="659.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="663.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="667.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="671.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="856" y="352" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">11</text>
+      <text x="698" y="372" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">GIT</text>
+      <text x="698" y="396" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">TOOLING · VERSIONING</text>
+      <circle cx="852" cy="400" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+    <g>
+      <rect x="888" y="324" width="264" height="96" rx="13" fill="url(#cardGrad)" stroke="#2D0B16" stroke-width="1.2"/>
+      <rect x="904" y="343" width="58" height="58" rx="14" fill="url(#badgeGrad)" stroke="#5E1028" stroke-width="1.2"/>
+      <path d="M910 344 H956" stroke="#FF5C77" stroke-width="1" opacity="0.35"/>
+      <g >
+<rect x="915.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="919.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="923.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="927.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="362.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="366.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="923.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="927.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="927.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="911.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="927.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="915.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="919.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="923.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="927.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="935.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="358.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="935.5" y="362.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="362.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="935.5" y="366.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="366.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="935.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="939.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="943.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="947.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="370.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="935.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="374.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="935.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="378.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="935.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+<rect x="951.5" y="382.5" width="3" height="3" fill="url(#iconGrad)" rx="1"/>
+</g>
+      <text x="1136" y="352" text-anchor="end" class="mono" font-size="11" letter-spacing="1.4" fill="#8A6473">12</text>
+      <text x="978" y="372" class="mono" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F7ECEE">GITHUB</text>
+      <text x="978" y="396" class="mono" font-size="11.6" letter-spacing="1.5" fill="#FF5C77">TOOLING · SHIPPING</text>
+      <circle cx="1132" cy="400" r="2.2" fill="#FF8FA3" opacity="0.55"/>
+    </g>
+
+
+    <rect x="0" y="0" width="1200" height="44" fill="#0A0308" opacity="0.72"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#2D0B16" stroke-width="1"/>
+    <circle cx="27" cy="22" r="4.6" fill="#FF2D55"/>
+    <circle cx="43" cy="22" r="4.6" fill="#A8123A"/>
+    <circle cx="59" cy="22" r="4.6" fill="#3D0B1A"/>
+    <text x="600" y="27" text-anchor="middle" class="mono" font-size="13" letter-spacing="2.2" fill="#D3AFBB">TECH STACK // TOOLKIT</text>
+    <circle class="pulse" cx="1091.2" cy="22" r="3.1" fill="#FF8FA3"/>
+    <text x="1174" y="27" text-anchor="end" class="mono" font-size="12.5" letter-spacing="1.6" fill="#FF8FA3">12 TOOLS</text>
+
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="450.5" rx="18" fill="none" stroke="#63112B" stroke-width="1.5"/>
+</svg>

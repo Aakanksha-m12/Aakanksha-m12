@@ -1,0 +1,386 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" width="420" height="440" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Scarlet Sorceress — original silhouette art</title>
+  <desc id="svgDesc">Original silhouette art of a Scarlet Sorceress seen from behind: long auburn waves, a glowing rose-gold tiara, a high-collared crimson cloak and both hands raised inside turning hex sigils, framed by a crimson moon and scarlet energy ribbons.</desc>
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#0D040A"/>
+      <stop offset="0.55" stop-color="#0A0308"/>
+      <stop offset="1" stop-color="#060205"/>
+    </linearGradient>
+    <radialGradient id="winGlow" cx="0.5" cy="0.26" r="0.8">
+      <stop offset="0" stop-color="#D7143A" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#8E112D" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#08030B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FF8FA3" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="winClip">
+      <rect x="0.75" y="0.75" width="418.5" height="438.5" rx="18"/>
+    </clipPath>
+    <clipPath id="artClip"><rect x="16" y="58" width="388" height="330" rx="12"/></clipPath>
+
+    <radialGradient id="artBg" cx="194" cy="136" r="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4A0D1E"/>
+      <stop offset="0.45" stop-color="#240812"/>
+      <stop offset="0.82" stop-color="#0E040B"/>
+      <stop offset="1" stop-color="#060206"/>
+    </radialGradient>
+    <radialGradient id="moonGrad" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#FFE3EA" stop-opacity="0.98"/>
+      <stop offset="0.32" stop-color="#FF7A92" stop-opacity="0.92"/>
+      <stop offset="0.68" stop-color="#D7143A" stop-opacity="0.72"/>
+      <stop offset="0.9" stop-color="#7C0D24" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#4A0D1E" stop-opacity="0.2"/>
+    </radialGradient>
+    <radialGradient id="handHalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE3EA" stop-opacity="0.8"/>
+      <stop offset="0.4" stop-color="#FF5C77" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FF2D55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hairBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4A120F"/>
+      <stop offset="0.55" stop-color="#26090A"/>
+      <stop offset="1" stop-color="#140406"/>
+    </linearGradient>
+    <linearGradient id="hairLock" x1="0.1" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#B73A25"/>
+      <stop offset="0.3" stop-color="#7C2118"/>
+      <stop offset="0.68" stop-color="#41100D"/>
+      <stop offset="1" stop-color="#180407"/>
+    </linearGradient>
+    <linearGradient id="hairLockR" x1="0.9" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#9E2C1D"/>
+      <stop offset="0.35" stop-color="#641713"/>
+      <stop offset="0.72" stop-color="#350C0C"/>
+      <stop offset="1" stop-color="#160407"/>
+    </linearGradient>
+    <linearGradient id="sleeveGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7E1630"/>
+      <stop offset="0.55" stop-color="#450B1A"/>
+      <stop offset="1" stop-color="#1C0409"/>
+    </linearGradient>
+    <linearGradient id="cloakGrad" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#8C122E"/>
+      <stop offset="0.4" stop-color="#5E0E22"/>
+      <stop offset="0.78" stop-color="#330812"/>
+      <stop offset="1" stop-color="#1A0409"/>
+    </linearGradient>
+    <linearGradient id="collarGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#C41B3A"/>
+      <stop offset="0.55" stop-color="#8B1028"/>
+      <stop offset="1" stop-color="#450814"/>
+    </linearGradient>
+    <linearGradient id="tiaraGrad" x1="0.1" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#FFF7F9"/>
+      <stop offset="0.3" stop-color="#FFD6E0"/>
+      <stop offset="0.58" stop-color="#FF8FA3"/>
+      <stop offset="0.82" stop-color="#FF3B5C"/>
+      <stop offset="1" stop-color="#A50F31"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE9DE"/>
+      <stop offset="0.5" stop-color="#F0AE9E"/>
+      <stop offset="1" stop-color="#B26A67"/>
+    </linearGradient>
+    <radialGradient id="gemGrad" cx="0.4" cy="0.32" r="0.72">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#FFC2CE"/>
+      <stop offset="1" stop-color="#FF3B5C"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.46" r="0.76">
+      <stop offset="0.62" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+
+    <filter id="bigGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="tiaraGlow" x="-50%" y="-80%" width="200%" height="260%">
+      <feDropShadow dx="0" dy="0" stdDeviation="1.6" flood-color="#FF2D55" flood-opacity="0.9"/>
+    </filter>
+    <filter id="sigilGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="0" stdDeviation="1.6" flood-color="#FF2D55" flood-opacity="0.85"/>
+    </filter>
+
+    <!-- fingertip-up open hand, wrist near local (0, 18) -->
+    <g id="hand">
+      <path d="M-7 4 C-10 -6 -11 -12 -11.5 -16 M-2.5 2 C-3.5 -8 -3.8 -16 -3.4 -23 M2.5 2 C3.5 -8 3.8 -17 3.4 -24 M7 4 C9.5 -4 10.8 -11 11.2 -16"
+            fill="none" stroke="url(#skinGrad)" stroke-width="4.3" stroke-linecap="round"/>
+      <path d="M-8 12 C-13 10 -16 5 -17 0" fill="none" stroke="url(#skinGrad)" stroke-width="4.1" stroke-linecap="round"/>
+      <ellipse cx="0" cy="8" rx="10.2" ry="11.4" fill="url(#skinGrad)"/>
+      <path d="M-8 5 C-3 1 3 1 8 5" fill="none" stroke="#FFE3EA" stroke-width="1" opacity="0.4" stroke-linecap="round"/>
+      <path d="M-11 -2 C-7 2 7 2 11 -2" fill="none" stroke="#8E3F42" stroke-width="0.9" opacity="0.4" stroke-linecap="round"/>
+    </g>
+
+    <!-- rotating hex sigil worn by each hand -->
+    <g id="handSigil">
+      <circle r="27" fill="none" stroke="#FF2D55" stroke-width="1.1" opacity="0.85"/>
+      <circle r="21" fill="none" stroke="#FF5C77" stroke-width="1" stroke-dasharray="2 6" opacity="0.75"/>
+      <polygon points="20.78,12 0,24 -20.78,12 -20.78,-12 0,-24 20.78,-12" fill="none" stroke="#FF8FA3" stroke-width="1.1" opacity="0.8"/>
+      <polygon points="11.26,6.5 0,13 -11.26,6.5 -11.26,-6.5 0,-13 11.26,-6.5" fill="none" stroke="#FFD6E0" stroke-width="1" opacity="0.75"/>
+      <polygon points="0,-4.2 4.2,0 0,4.2 -4.2,0" fill="#FFFFFF" opacity="0.95"/>
+      <polygon points="0,-30 3,-27 0,-24 -3,-27" fill="#FF8FA3"/>
+      <polygon points="0,24 3,27 0,30 -3,27" fill="#FF8FA3"/>
+      <polygon points="-27,-3 -24,0 -27,3 -30,0" fill="#FF5C77"/>
+      <polygon points="27,-3 30,0 27,3 24,0" fill="#FF5C77"/>
+    </g>
+    
+  </defs>
+  <style>
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .blink { animation: hudBlink 1.18s steps(1, end) infinite; }
+    .pulse { animation: hudPulse 3.8s ease-in-out infinite; }
+    .spin { animation: hudSpin 70s linear infinite; }
+    .spin.rev { animation-direction: reverse; animation-duration: 46s; }
+    .dash { animation: hudDash 9s linear infinite; }
+    .float { animation: hudFloat 5.2s ease-in-out infinite; }
+    .ember { animation: hudEmber 6.5s ease-in infinite; }
+    @keyframes hudBlink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @keyframes hudPulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes hudSpin { to { transform: rotate(360deg); } }
+    @keyframes hudDash { to { stroke-dashoffset: -260; } }
+    @keyframes hudFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes hudEmber {
+      0% { transform: translateY(0); opacity: 0; }
+      18% { opacity: .9; }
+      100% { transform: translateY(-62px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+
+    .flow { stroke-dasharray: 18 150; animation: flowDash 4.6s linear infinite; }
+    .flow2 { stroke-dasharray: 14 140; animation: flowDash 6.2s linear infinite reverse; }
+    .pulseRing { animation: sigilBreathe 5.4s ease-in-out infinite; }
+    @keyframes flowDash { to { stroke-dashoffset: -168; } }
+    @keyframes sigilBreathe {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+</style>
+<g clip-path="url(#winClip)">
+<rect width="420" height="440" fill="url(#winBg)"/><rect width="420" height="440" fill="url(#winGlow)"/><rect width="420" height="440" fill="url(#dotGrid)"/>
+
+    <g clip-path="url(#artClip)">
+      <rect x="16" y="58" width="388" height="330" fill="url(#artBg)"/>
+      <g transform="translate(16 58)">
+        
+    <circle cx="194" cy="126" r="150" fill="#FF2D55" opacity="0.34" filter="url(#bigGlow)"/>
+    <circle cx="194" cy="126" r="82" fill="url(#moonGrad)"/>
+    <g class="spin" style="animation-duration:110s" opacity="0.9">
+      <g transform="translate(194 126)">
+        <circle r="104" fill="none" stroke="#FF2D55" stroke-width="1.2" opacity="0.62"/>
+        <circle r="94" fill="none" stroke="#FF8FA3" stroke-width="1" stroke-dasharray="2 9" opacity="0.55"/>
+        <path d="M106 0L114 0M102.39 27.43L110.12 29.51M91.8 53L98.73 57M74.95 74.95L80.61 80.61M53 91.8L57 98.73M27.43 102.39L29.51 110.12M0 106L0 114M-27.43 102.39L-29.51 110.12M-53 91.8L-57 98.73M-74.95 74.95L-80.61 80.61M-91.8 53L-98.73 57M-102.39 27.43L-110.12 29.51M-106 0L-114 0M-102.39 -27.43L-110.12 -29.51M-91.8 -53L-98.73 -57M-74.95 -74.95L-80.61 -80.61M-53 -91.8L-57 -98.73M-27.43 -102.39L-29.51 -110.12M0 -106L0 -114M27.43 -102.39L29.51 -110.12M53 -91.8L57 -98.73M74.95 -74.95L80.61 -80.61M91.8 -53L98.73 -57M102.39 -27.43L110.12 -29.51" fill="none" stroke="#FF8FA3" stroke-width="1.2" opacity="0.6"/>
+      </g>
+    </g>
+    <g class="spin rev" style="animation-duration:80s" opacity="0.5">
+      <g transform="translate(194 126)">
+        <polygon points="0,-92 80,46 -80,46" fill="none" stroke="#FF5C77" stroke-width="1"/>
+        <polygon points="0,92 80,-46 -80,-46" fill="none" stroke="#FF5C77" stroke-width="1"/>
+      </g>
+    </g>
+        
+    <g fill="none" stroke-linecap="round">
+      <path d="M54 108 C28 82 26 44 54 22" stroke="#FF2D55" stroke-width="7" opacity="0.22" filter="url(#softGlow)"/>
+      <path d="M54 108 C28 82 26 44 54 22" stroke="#FF8FA3" stroke-width="2" opacity="0.8"/>
+      <path class="flow" d="M54 108 C28 82 26 44 54 22" stroke="#FFF1F4" stroke-width="1.1" opacity="0.9"/>
+
+      <path d="M334 108 C360 82 362 44 334 22" stroke="#FF2D55" stroke-width="7" opacity="0.22" filter="url(#softGlow)"/>
+      <path d="M334 108 C360 82 362 44 334 22" stroke="#FF8FA3" stroke-width="2" opacity="0.8"/>
+      <path class="flow2" d="M334 108 C360 82 362 44 334 22" stroke="#FFF1F4" stroke-width="1.1" opacity="0.9"/>
+
+      <path d="M38 238 C20 272 34 304 78 324" stroke="#FF2D55" stroke-width="7" opacity="0.2" filter="url(#softGlow)"/>
+      <path d="M38 238 C20 272 34 304 78 324" stroke="#FF5C77" stroke-width="1.8" opacity="0.72"/>
+      <path class="flow2" d="M38 238 C20 272 34 304 78 324" stroke="#FFF1F4" stroke-width="1" opacity="0.85"/>
+
+      <path d="M350 238 C368 272 354 304 310 324" stroke="#FF2D55" stroke-width="7" opacity="0.2" filter="url(#softGlow)"/>
+      <path d="M350 238 C368 272 354 304 310 324" stroke="#FF5C77" stroke-width="1.8" opacity="0.72"/>
+      <path class="flow" d="M350 238 C368 272 354 304 310 324" stroke="#FFF1F4" stroke-width="1" opacity="0.85"/>
+    </g>
+        
+    <!-- raised arms: dark sleeves with lit cuffs -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M148 214 C124 216 104 212 95 198 C88 186 82 164 72 146" stroke="#2A0810" stroke-width="30"/>
+      <path d="M148 214 C124 216 104 212 95 198 C88 186 82 164 72 146" stroke="url(#sleeveGrad)" stroke-width="24.5"/>
+      <path d="M142 205 C122 206 108 202 100 191 C94 181 89 166 82 152" stroke="#FF8FA3" stroke-width="1.9" opacity="0.62"/>
+      <path d="M240 214 C264 216 284 212 293 198 C300 186 306 164 316 146" stroke="#2A0810" stroke-width="30"/>
+      <path d="M240 214 C264 216 284 212 293 198 C300 186 306 164 316 146" stroke="url(#sleeveGrad)" stroke-width="24.5"/>
+      <path d="M246 205 C266 206 280 202 288 191 C294 181 299 166 306 152" stroke="#FF8FA3" stroke-width="1.9" opacity="0.62"/>
+    </g>
+    <!-- rose-gold cuffs -->
+    <path d="M75 157 L89 149" stroke="#FF8FA3" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M313 157 L299 149" stroke="#FF8FA3" stroke-width="5.2" stroke-linecap="round"/>
+    <circle cx="82" cy="153" r="2.4" fill="#FFD6E0"/>
+    <circle cx="306" cy="153" r="2.4" fill="#FFD6E0"/>
+
+    <!-- open hands -->
+    <use href="#hand" transform="translate(67 142) rotate(-20) scale(0.96)"/>
+    <use href="#hand" transform="translate(317 142) rotate(20) scale(0.96)"/>
+    
+    <circle cx="65" cy="135" r="34.7" fill="url(#handHalo)" class="pulseRing"/>
+    <g transform="translate(65 135) scale(1.02)">
+      <g class="spin" style="animation-duration:26s">
+        <use href="#handSigil" filter="url(#sigilGlow)"/>
+      </g>
+    </g>
+    
+    <circle cx="319" cy="135" r="34.7" fill="url(#handHalo)" class="pulseRing"/>
+    <g transform="translate(319 135) scale(1.02)">
+      <g class="spin" style="animation-duration:30s">
+        <use href="#handSigil" filter="url(#sigilGlow)"/>
+      </g>
+    </g>
+    
+        
+    <!-- high collar wings behind the shoulders -->
+    <path d="M162 198 C143 190 126 172 122 146 C134 156 148 164 156 170 C162 178 168 186 172 194 Z"
+          fill="url(#collarGrad)" stroke="#FF8FA3" stroke-width="0.9" stroke-opacity="0.55" stroke-linejoin="round"/>
+    <path d="M226 198 C245 190 262 172 266 146 C254 156 240 164 232 170 C226 178 220 186 216 194 Z"
+          fill="url(#collarGrad)" stroke="#FF8FA3" stroke-width="0.9" stroke-opacity="0.55" stroke-linejoin="round"/>
+    <path d="M128 156 C132 172 142 186 156 196" fill="none" stroke="#FFD6E0" stroke-width="1.1" opacity="0.5" stroke-linecap="round"/>
+    <path d="M260 156 C256 172 246 186 232 196" fill="none" stroke="#FFD6E0" stroke-width="1.1" opacity="0.5" stroke-linecap="round"/>
+
+    <!-- flowing cloak back -->
+    <path d="M132 208 C116 202 100 204 86 214 C92 222 96 232 96 244 C88 274 80 302 74 332 L314 332 C306 300 298 272 290 244 C290 232 294 222 300 214 C286 204 270 202 256 208 C244 196 226 188 210 186 L178 186 C162 188 144 196 132 208 Z"
+          fill="url(#cloakGrad)"/>
+    <path d="M132 208 C116 202 100 204 86 214 C92 222 96 232 96 244" fill="none" stroke="#FF8FA3" stroke-width="1.8" opacity="0.72" stroke-linecap="round"/>
+    <path d="M256 208 C272 202 288 204 300 214 C294 222 290 232 290 244" fill="none" stroke="#FF8FA3" stroke-width="1.8" opacity="0.72" stroke-linecap="round"/>
+    <path d="M132 208 C144 196 162 188 178 186 M256 208 C244 196 226 188 210 186" fill="none" stroke="#FF5C77" stroke-width="1.2" opacity="0.4" stroke-linecap="round"/>
+
+    <!-- lit fold on the stage-left side -->
+    <path d="M160 214 C150 244 142 284 138 332 L160 332 C162 288 170 248 180 214 Z" fill="#9A1733" opacity="0.28"/>
+    <path d="M118 250 C110 276 104 304 100 332 M270 250 C278 276 284 304 288 332 M150 240 C144 268 140 300 140 332 M238 240 C244 268 248 300 248 332 M194 266 V332"
+          fill="none" stroke="#3D0713" stroke-width="1.4" opacity="0.6" stroke-linecap="round"/>
+
+    <!-- back filigree + gem -->
+    <path d="M158 220 C172 230 184 238 194 240 M230 220 C216 230 204 238 194 240" fill="none" stroke="#FF8FA3" stroke-width="1.2" opacity="0.62" stroke-linecap="round"/>
+    <polygon points="194,236.6 201.4,244 194,251.4 186.6,244" fill="url(#gemGrad)" stroke="#FFD6E0" stroke-width="1"/>
+    <polygon points="194,224.4 197.6,228 194,231.6 190.4,228" fill="#FF8FA3" opacity="0.9"/>
+    
+        
+    <!-- hair base -->
+    <path d="M194 92 C170 92 155 112 155 138 C155 164 148 190 146 222 L146 306 L242 306 L242 222 C240 190 233 164 233 138 C233 112 218 92 194 92 Z" fill="url(#hairBase)"/>
+
+    <!-- five flowing locks (left outer to right outer) -->
+    <path d="M184 100 C160 108 150 132 154 158 C158 182 136 204 132 232 C128 258 146 280 118 314 C142 306 158 288 160 262 C162 238 174 216 174 190 C174 160 176 128 192 104 Z" fill="url(#hairLock)"/>
+    <path d="M190 102 C174 122 172 152 171 180 C170 208 154 230 156 258 C158 282 148 304 140 320 C158 312 172 294 176 270 C180 246 186 224 187 194 C188 164 190 134 198 106 Z" fill="url(#hairLock)"/>
+    <path d="M194 100 C184 122 186 154 188 182 C190 212 178 242 184 272 C188 294 192 310 196 326 C200 310 206 292 202 268 C198 240 208 212 203 184 C200 154 204 124 194 100 Z" fill="url(#hairLock)"/>
+    <path d="M198 102 C214 122 216 152 217 180 C218 208 234 230 232 260 C230 284 240 304 248 320 C230 312 216 294 212 270 C208 246 202 224 201 194 C200 164 198 134 190 106 Z" fill="url(#hairLockR)"/>
+    <path d="M204 100 C228 108 238 132 234 158 C230 182 252 204 254 232 C258 258 242 280 268 314 C246 306 230 288 228 262 C226 238 214 216 214 190 C214 160 212 128 196 104 Z" fill="url(#hairLockR)"/>
+
+    <!-- crown-of-head sheen + strand glints -->
+    <path d="M164 118 C168 104 180 96 194 96 C208 96 220 104 224 118" fill="none" stroke="#C2462D" stroke-width="1.6" opacity="0.5" stroke-linecap="round"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M170 114 C160 136 158 160 152 182" stroke="#E8754F" stroke-width="1.3" opacity="0.45"/>
+      <path d="M182 118 C176 142 174 168 168 192" stroke="#F08A62" stroke-width="1.1" opacity="0.35"/>
+      <path d="M194 114 C190 142 192 170 190 198" stroke="#E8754F" stroke-width="1.3" opacity="0.4"/>
+      <path d="M212 118 C220 142 220 168 226 192" stroke="#F08A62" stroke-width="1.1" opacity="0.32"/>
+      <path d="M224 112 C234 134 234 160 242 182" stroke="#E8754F" stroke-width="1.3" opacity="0.45"/>
+      <path d="M156 200 C146 232 146 262 140 288" stroke="#C2462D" stroke-width="1.2" opacity="0.35"/>
+      <path d="M232 200 C244 232 242 264 250 288" stroke="#C2462D" stroke-width="1.2" opacity="0.32"/>
+    </g>
+    <!-- rim light from the moon -->
+    <path d="M166 102 C154 114 153 134 154 152 C155 166 152 178 148 190" fill="none" stroke="#FF8FA3" stroke-width="1.7" opacity="0.66" stroke-linecap="round"/>
+    <path d="M222 102 C234 114 235 134 234 152 C233 166 236 178 240 190" fill="none" stroke="#FF5C77" stroke-width="1.4" opacity="0.5" stroke-linecap="round"/>
+    
+        
+    <g filter="url(#tiaraGlow)" transform="translate(194 86) scale(0.35) translate(-194 -133)">
+      <path d="M86 112 C100 128 118 146 132 166 C136 136 142 108 150 88 C160 112 170 148 176 172 C182 140 188 94 194 50 C200 94 206 140 212 172 C218 148 228 112 238 88 C246 108 252 136 256 166 C270 148 288 128 302 112 C312 148 306 190 286 208 C250 216 138 216 102 208 C80 190 76 148 86 112 Z" fill="url(#tiaraGrad)" stroke="#FFD6E0" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M104 190 C144 203 244 203 284 190 L279 205 C244 217 144 217 109 205 Z" fill="#FFB3C1" stroke="#FFF7F9" stroke-width="1.6" stroke-linejoin="round"/>
+      <polygon points="194,106 204,116 194,126 184,116" fill="url(#gemGrad)" stroke="#FFF7F9" stroke-width="1.6"/>
+      <polygon points="150,118.6 155.4,124 150,129.4 144.6,124" fill="#FFF4F6"/>
+      <polygon points="238,118.6 243.4,124 238,129.4 232.6,124" fill="#FFF4F6"/>
+    </g>
+    <path d="M194 42.5 Q195.2 48.8 201.5 50 Q195.2 51.2 194 57.5 Q192.8 51.2 186.5 50 Q192.8 48.8 194 42.5 Z" fill="#FFFFFF" opacity="0.95"/>
+    <path d="M194 47.2 Q194.448 49.552 196.8 50 Q194.448 50.448 194 52.8 Q193.552 50.448 191.2 50 Q193.552 49.552 194 47.2 Z" fill="#FFE8ED" opacity="0.95"/>
+    
+        
+    <g transform="translate(38 178)">
+      <g class="float" style="animation-delay:-0.5s">
+        <circle r="19.8" fill="#FF2D55" opacity="0.2" filter="url(#softGlow)"/>
+        <polygon points="7.79,4.5 0,9 -7.79,4.5 -7.79,-4.5 0,-9 7.79,-4.5" fill="#FF2D55" fill-opacity="0.12" stroke="#FF5C77" stroke-width="1.3"/>
+        <polygon points="4.8,2.77 0,5.54 -4.8,2.77 -4.8,-2.77 0,-5.54 4.8,-2.77" fill="#FFD6E0" opacity="0.92"/>
+      </g>
+    </g>
+    <g transform="translate(352 176)">
+      <g class="float" style="animation-delay:-2.3s">
+        <circle r="19.8" fill="#FF2D55" opacity="0.2" filter="url(#softGlow)"/>
+        <polygon points="7.79,4.5 0,9 -7.79,4.5 -7.79,-4.5 0,-9 7.79,-4.5" fill="#FF2D55" fill-opacity="0.12" stroke="#FF5C77" stroke-width="1.3"/>
+        <polygon points="4.8,2.77 0,5.54 -4.8,2.77 -4.8,-2.77 0,-5.54 4.8,-2.77" fill="#FFD6E0" opacity="0.92"/>
+      </g>
+    </g>
+    <g transform="translate(112 68)">
+      <g class="float" style="animation-delay:-3.5s">
+        <circle r="14.3" fill="#FF2D55" opacity="0.2" filter="url(#softGlow)"/>
+        <polygon points="5.63,3.25 0,6.5 -5.63,3.25 -5.63,-3.25 0,-6.5 5.63,-3.25" fill="#FF2D55" fill-opacity="0.12" stroke="#FF5C77" stroke-width="1.3"/>
+        <polygon points="3.8,2.19 0,4.39 -3.8,2.19 -3.8,-2.2 0,-4.39 3.8,-2.2" fill="#FFD6E0" opacity="0.92"/>
+      </g>
+    </g>
+    <g transform="translate(278 66)">
+      <g class="float" style="animation-delay:-1.2s">
+        <circle r="14.3" fill="#FF2D55" opacity="0.2" filter="url(#softGlow)"/>
+        <polygon points="5.63,3.25 0,6.5 -5.63,3.25 -5.63,-3.25 0,-6.5 5.63,-3.25" fill="#FF2D55" fill-opacity="0.12" stroke="#FF5C77" stroke-width="1.3"/>
+        <polygon points="3.8,2.19 0,4.39 -3.8,2.19 -3.8,-2.2 0,-4.39 3.8,-2.2" fill="#FFD6E0" opacity="0.92"/>
+      </g>
+    </g>
+    <g transform="translate(28 94)">
+      <g class="float" style="animation-delay:-4.0s">
+        <circle r="11.0" fill="#FF2D55" opacity="0.2" filter="url(#softGlow)"/>
+        <polygon points="4.33,2.5 0,5 -4.33,2.5 -4.33,-2.5 0,-5 4.33,-2.5" fill="#FF2D55" fill-opacity="0.12" stroke="#FF5C77" stroke-width="1.3"/>
+        <polygon points="3.2,1.85 0,3.7 -3.2,1.85 -3.2,-1.85 0,-3.7 3.2,-1.85" fill="#FFD6E0" opacity="0.92"/>
+      </g>
+    </g>
+    <g transform="translate(360 86)">
+      <g class="float" style="animation-delay:-2.8s">
+        <circle r="11.0" fill="#FF2D55" opacity="0.2" filter="url(#softGlow)"/>
+        <polygon points="4.33,2.5 0,5 -4.33,2.5 -4.33,-2.5 0,-5 4.33,-2.5" fill="#FF2D55" fill-opacity="0.12" stroke="#FF5C77" stroke-width="1.3"/>
+        <polygon points="3.2,1.85 0,3.7 -3.2,1.85 -3.2,-1.85 0,-3.7 3.2,-1.85" fill="#FFD6E0" opacity="0.92"/>
+      </g>
+    </g>
+    <g transform="translate(44 288)">
+      <g class="float" style="animation-delay:-1.7s">
+        <circle r="13.2" fill="#FF2D55" opacity="0.2" filter="url(#softGlow)"/>
+        <polygon points="5.2,3 0,6 -5.2,3 -5.2,-3 0,-6 5.2,-3" fill="#FF2D55" fill-opacity="0.12" stroke="#FF5C77" stroke-width="1.3"/>
+        <polygon points="3.6,2.08 0,4.16 -3.6,2.08 -3.6,-2.08 0,-4.16 3.6,-2.08" fill="#FFD6E0" opacity="0.92"/>
+      </g>
+    </g>
+    <g transform="translate(346 292)">
+      <g class="float" style="animation-delay:-3.1s">
+        <circle r="13.2" fill="#FF2D55" opacity="0.2" filter="url(#softGlow)"/>
+        <polygon points="5.2,3 0,6 -5.2,3 -5.2,-3 0,-6 5.2,-3" fill="#FF2D55" fill-opacity="0.12" stroke="#FF5C77" stroke-width="1.3"/>
+        <polygon points="3.6,2.08 0,4.16 -3.6,2.08 -3.6,-2.08 0,-4.16 3.6,-2.08" fill="#FFD6E0" opacity="0.92"/>
+      </g>
+    </g>
+        <path d="M98 91 Q99.12 96.88 105 98 Q99.12 99.12 98 105 Q96.88 99.12 91 98 Q96.88 96.88 98 91 Z" fill="#FFE8ED" opacity="0.85"/><path d="M292 87 Q293.12 92.88 299 94 Q293.12 95.12 292 101 Q290.88 95.12 285 94 Q290.88 92.88 292 87 Z" fill="#FFE8ED" opacity="0.85"/><path d="M52 135.4 Q52.736 139.264 56.6 140 Q52.736 140.736 52 144.6 Q51.264 140.736 47.4 140 Q51.264 139.264 52 135.4 Z" fill="#FFD6E0" opacity="0.8"/><path d="M336 135.4 Q336.736 139.264 340.6 140 Q336.736 140.736 336 144.6 Q335.264 140.736 331.4 140 Q335.264 139.264 336 135.4 Z" fill="#FFD6E0" opacity="0.8"/><path d="M160 41.4 Q160.736 45.264 164.6 46 Q160.736 46.736 160 50.6 Q159.264 46.736 155.4 46 Q159.264 45.264 160 41.4 Z" fill="#FFD6E0" opacity="0.75"/><path d="M232 38.6 Q232.864 43.136 237.4 44 Q232.864 44.864 232 49.4 Q231.136 44.864 226.6 44 Q231.136 43.136 232 38.6 Z" fill="#FFD6E0" opacity="0.8"/><path d="M70 202.4 Q70.576 205.424 73.6 206 Q70.576 206.576 70 209.6 Q69.424 206.576 66.4 206 Q69.424 205.424 70 202.4 Z" fill="#FF8FA3" opacity="0.7"/><path d="M322 204.4 Q322.576 207.424 325.6 208 Q322.576 208.576 322 211.6 Q321.424 208.576 318.4 208 Q321.424 207.424 322 204.4 Z" fill="#FF8FA3" opacity="0.7"/>
+        <circle class="ember" style="animation-delay:-0.4s" cx="28" cy="326" r="2.0" fill="#FFD6E0"/><circle class="ember" style="animation-delay:-2.2s" cx="60" cy="328" r="1.5" fill="#FFD6E0"/><circle class="ember" style="animation-delay:-4.1s" cx="108" cy="326" r="2.1" fill="#FFD6E0"/><circle class="ember" style="animation-delay:-1.3s" cx="160" cy="326" r="1.6" fill="#FFD6E0"/><circle class="ember" style="animation-delay:-3.4s" cx="232" cy="326" r="1.8" fill="#FFD6E0"/><circle class="ember" style="animation-delay:-5.2s" cx="288" cy="328" r="1.5" fill="#FFD6E0"/><circle class="ember" style="animation-delay:-0.9s" cx="336" cy="326" r="2.0" fill="#FFD6E0"/><circle class="ember" style="animation-delay:-3.7s" cx="364" cy="326" r="1.3" fill="#FFD6E0"/>
+      </g>
+      <rect x="16" y="58" width="388" height="330" fill="url(#vignette)"/>
+    </g>
+
+    <g fill="none" stroke="#FF8FA3" stroke-width="1.6" opacity="0.8" stroke-linecap="round">
+      <path d="M26 76V68h8"/><path d="M386 68h8v8"/><path d="M26 370v8h8"/><path d="M386 378h8v-8"/>
+    </g>
+    <polygon points="108,411 111,414 108,417 105,414" fill="#FF8FA3"/>
+    <text x="210" y="418" text-anchor="middle" class="mono" font-size="12.8" letter-spacing="2.4" fill="#B58C9A">SCARLET SORCERESS</text>
+    <polygon points="312,411 315,414 312,417 309,414" fill="#FF8FA3"/>
+    
+
+    <rect x="0" y="0" width="420" height="44" fill="#0A0308" opacity="0.72"/>
+    <line x1="0" y1="44" x2="420" y2="44" stroke="#2D0B16" stroke-width="1"/>
+    <circle cx="27" cy="22" r="4.6" fill="#FF2D55"/>
+    <circle cx="43" cy="22" r="4.6" fill="#A8123A"/>
+    <circle cx="59" cy="22" r="4.6" fill="#3D0B1A"/>
+    <text x="210" y="27" text-anchor="middle" class="mono" font-size="13" letter-spacing="2.2" fill="#D3AFBB">SIGIL.SVG</text>
+    <circle class="pulse" cx="328.4" cy="22" r="3.1" fill="#FF8FA3"/>
+    <text x="394" y="27" text-anchor="end" class="mono" font-size="12.5" letter-spacing="1.6" fill="#FF8FA3">ART_01</text>
+
+</g>
+<rect x="0.75" y="0.75" width="418.5" height="438.5" rx="18" fill="none" stroke="#63112B" stroke-width="1.5"/>
+</svg>

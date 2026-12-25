@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 566" width="1200" height="566" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Projects — build log of four featured projects</title>
+  <desc id="svgDesc">Build log with four featured projects: N-logistics, a Java logistics platform with RBAC, SSO and audit logging; smart-roster, honest explainable monthly rostering with Java, Spring Boot and React; spliteasy-Aakanksha, a React and Vite expense splitter using browser storage; and CreatorPulse, a content platform with OpenCV thumbnail analysis on React, Spring Boot and MySQL.</desc>
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#0D040A"/>
+      <stop offset="0.55" stop-color="#0A0308"/>
+      <stop offset="1" stop-color="#060205"/>
+    </linearGradient>
+    <radialGradient id="winGlow" cx="0.16" cy="0.06" r="0.8">
+      <stop offset="0" stop-color="#D7143A" stop-opacity="0.2"/>
+      <stop offset="0.55" stop-color="#8E112D" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#08030B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FF8FA3" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="winClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="564.5" rx="18"/>
+    </clipPath>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#180A14"/>
+      <stop offset="1" stop-color="#0C040A"/>
+    </linearGradient>
+    <linearGradient id="cardEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF2D55" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FF2D55" stop-opacity="0"/>
+    </linearGradient>
+
+  </defs>
+  <style>
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .blink { animation: hudBlink 1.18s steps(1, end) infinite; }
+    .pulse { animation: hudPulse 3.8s ease-in-out infinite; }
+    .spin { animation: hudSpin 70s linear infinite; }
+    .spin.rev { animation-direction: reverse; animation-duration: 46s; }
+    .dash { animation: hudDash 9s linear infinite; }
+    .float { animation: hudFloat 5.2s ease-in-out infinite; }
+    .ember { animation: hudEmber 6.5s ease-in infinite; }
+    @keyframes hudBlink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @keyframes hudPulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes hudSpin { to { transform: rotate(360deg); } }
+    @keyframes hudDash { to { stroke-dashoffset: -260; } }
+    @keyframes hudFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes hudEmber {
+      0% { transform: translateY(0); opacity: 0; }
+      18% { opacity: .9; }
+      100% { transform: translateY(-62px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+</style>
+<g clip-path="url(#winClip)">
+<rect width="1200" height="566" fill="url(#winBg)"/><rect width="1200" height="566" fill="url(#winGlow)"/><rect width="1200" height="566" fill="url(#dotGrid)"/>
+
+    <polygon points="1243.92,130 1140,190 1036.08,130 1036.08,10 1140,-50 1243.92,10" fill="none" stroke="#FF5C77" stroke-width="1" opacity="0.05"/>
+    <text x="48" y="86" class="mono" font-size="13.5" letter-spacing="2.2" fill="#FF8FA3">[ PROJECTS // BUILD LOG ]</text>
+    <text x="1152" y="86" text-anchor="end" class="mono" font-size="11.6" letter-spacing="1.7" fill="#8A6473">SELECTED BUILDS · REAL CODE · OPEN TO EXPLORE</text>
+    <line x1="48" y1="96" x2="1152" y2="96" stroke="#2F0B18" stroke-width="1"/>
+    <line x1="48" y1="96" x2="128" y2="96" stroke="#FF5C77" stroke-width="1.4" opacity="0.75"/>
+    
+    <g>
+      <rect x="48" y="114" width="540" height="204" rx="14" fill="url(#cardGrad)" stroke="#4A0E24" stroke-width="1.2"/>
+      <rect x="72" y="115" width="120" height="2" rx="1" fill="url(#cardEdge)" opacity="0.9"/>
+      <polygon points="586.09,269 522,306 457.91,269 457.91,195 522,158 586.09,195" fill="none" stroke="#FF5C77" stroke-width="1" opacity="0.055"/>
+
+      <text x="72" y="149" class="mono" font-size="12.2" letter-spacing="1.9" fill="#FF5C77">01 // JAVA · LOGISTICS PLATFORM</text>
+      <circle cx="554" cy="146" r="15" fill="#1D0710" stroke="#FF2D55" stroke-width="1.1" stroke-opacity="0.75"/>
+      <path d="M548.8 151.2 L559.2 140.8 M549.3 140.8 H559.2 V150.7" fill="none" stroke="#FF8FA3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <text x="72" y="187" class="mono" font-size="25" font-weight="700" letter-spacing="1.5" fill="#FFD6E0">N-LOGISTICS</text>
+
+      <text x="72" y="222" class="sans" font-size="16" fill="#DEC4CC">Logistics management with role-based access control,</text>
+      <text x="72" y="248" class="sans" font-size="16" fill="#DEC4CC">single sign-on, container allocation, pricing &amp; audit logs.</text>
+
+      <rect x="72" y="268" width="54.4" height="30" rx="8" fill="#2A0A18" stroke="#FF2D55" stroke-width="1.1"/><text x="99.2" y="287.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#FFD6E0">JAVA</text><rect x="134.4" y="268" width="54.4" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="161.6" y="287.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">RBAC</text><rect x="196.8" y="268" width="46" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="219.8" y="287.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">SSO</text><rect x="250.8" y="268" width="104.8" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="303.2" y="287.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">AUDIT LOGS</text>
+    </g>
+    <g>
+      <rect x="612" y="114" width="540" height="204" rx="14" fill="url(#cardGrad)" stroke="#4A0E24" stroke-width="1.2"/>
+      <rect x="636" y="115" width="120" height="2" rx="1" fill="url(#cardEdge)" opacity="0.9"/>
+      <polygon points="1150.09,269 1086,306 1021.91,269 1021.91,195 1086,158 1150.09,195" fill="none" stroke="#FF5C77" stroke-width="1" opacity="0.055"/>
+
+      <text x="636" y="149" class="mono" font-size="12.2" letter-spacing="1.9" fill="#FF5C77">02 // JAVA · SPRING BOOT · REACT</text>
+      <circle cx="1118" cy="146" r="15" fill="#1D0710" stroke="#FF2D55" stroke-width="1.1" stroke-opacity="0.75"/>
+      <path d="M1112.8 151.2 L1123.2 140.8 M1113.3 140.8 H1123.2 V150.7" fill="none" stroke="#FF8FA3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <text x="636" y="187" class="mono" font-size="25" font-weight="700" letter-spacing="1.5" fill="#FFD6E0">SMART-ROSTER</text>
+
+      <text x="636" y="222" class="sans" font-size="16" fill="#DEC4CC">Honest, explainable monthly rostering for</text>
+      <text x="636" y="248" class="sans" font-size="16" fill="#DEC4CC">multi-brand support teams.</text>
+
+      <rect x="636" y="268" width="54.4" height="30" rx="8" fill="#2A0A18" stroke="#FF2D55" stroke-width="1.1"/><text x="663.2" y="287.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#FFD6E0">JAVA</text><rect x="698.4" y="268" width="113.2" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="755" y="287.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">SPRING BOOT</text><rect x="819.6" y="268" width="62.8" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="851" y="287.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">REACT</text>
+    </g>
+    <g>
+      <rect x="48" y="334" width="540" height="204" rx="14" fill="url(#cardGrad)" stroke="#4A0E24" stroke-width="1.2"/>
+      <rect x="72" y="335" width="120" height="2" rx="1" fill="url(#cardEdge)" opacity="0.9"/>
+      <polygon points="586.09,489 522,526 457.91,489 457.91,415 522,378 586.09,415" fill="none" stroke="#FF5C77" stroke-width="1" opacity="0.055"/>
+
+      <text x="72" y="369" class="mono" font-size="12.2" letter-spacing="1.9" fill="#FF5C77">03 // JAVASCRIPT · REACT · VITE</text>
+      <circle cx="554" cy="366" r="15" fill="#1D0710" stroke="#FF2D55" stroke-width="1.1" stroke-opacity="0.75"/>
+      <path d="M548.8 371.2 L559.2 360.8 M549.3 360.8 H559.2 V370.7" fill="none" stroke="#FF8FA3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <text x="72" y="407" class="mono" font-size="25" font-weight="700" letter-spacing="1.5" fill="#FFD6E0">SPLITEASY-AAKANKSHA</text>
+
+      <text x="72" y="442" class="sans" font-size="16" fill="#DEC4CC">Split shared expenses without the awkward maths.</text>
+      <text x="72" y="468" class="sans" font-size="16" fill="#DEC4CC">Browser storage for now.</text>
+
+      <rect x="72" y="488" width="104.8" height="30" rx="8" fill="#2A0A18" stroke="#FF2D55" stroke-width="1.1"/><text x="124.4" y="507.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#FFD6E0">JAVASCRIPT</text><rect x="184.8" y="488" width="62.8" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="216.2" y="507.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">REACT</text><rect x="255.6" y="488" width="54.4" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="282.8" y="507.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">VITE</text><rect x="318" y="488" width="146.8" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="391.4" y="507.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">BROWSER STORAGE</text>
+    </g>
+    <g>
+      <rect x="612" y="334" width="540" height="204" rx="14" fill="url(#cardGrad)" stroke="#4A0E24" stroke-width="1.2"/>
+      <rect x="636" y="335" width="120" height="2" rx="1" fill="url(#cardEdge)" opacity="0.9"/>
+      <polygon points="1150.09,489 1086,526 1021.91,489 1021.91,415 1086,378 1150.09,415" fill="none" stroke="#FF5C77" stroke-width="1" opacity="0.055"/>
+
+      <text x="636" y="369" class="mono" font-size="12.2" letter-spacing="1.9" fill="#FF5C77">04 // JAVASCRIPT · SPRING BOOT · MYSQL</text>
+      <circle cx="1118" cy="366" r="15" fill="#1D0710" stroke="#FF2D55" stroke-width="1.1" stroke-opacity="0.75"/>
+      <path d="M1112.8 371.2 L1123.2 360.8 M1113.3 360.8 H1123.2 V370.7" fill="none" stroke="#FF8FA3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <text x="636" y="407" class="mono" font-size="25" font-weight="700" letter-spacing="1.5" fill="#FFD6E0">CREATORPULSE</text>
+
+      <text x="636" y="442" class="sans" font-size="16" fill="#DEC4CC">Content management platform with OpenCV thumbnail</text>
+      <text x="636" y="468" class="sans" font-size="16" fill="#DEC4CC">analysis, built with React, Spring Boot and MySQL.</text>
+
+      <rect x="636" y="488" width="104.8" height="30" rx="8" fill="#2A0A18" stroke="#FF2D55" stroke-width="1.1"/><text x="688.4" y="507.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#FFD6E0">JAVASCRIPT</text><rect x="748.8" y="488" width="62.8" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="780.2" y="507.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">REACT</text><rect x="819.6" y="488" width="113.2" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="876.2" y="507.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">SPRING BOOT</text><rect x="940.8" y="488" width="62.8" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="972.2" y="507.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">MYSQL</text><rect x="1011.6" y="488" width="71.2" height="30" rx="8" fill="#150711" stroke="#4A0E24" stroke-width="1.1" stroke-opacity="0.85"/><text x="1047.2" y="507.32" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#F0CAD4">OPENCV</text>
+    </g>
+    
+
+    <rect x="0" y="0" width="1200" height="44" fill="#0A0308" opacity="0.72"/>
+    <line x1="0" y1="44" x2="1200" y2="44" stroke="#2D0B16" stroke-width="1"/>
+    <circle cx="27" cy="22" r="4.6" fill="#FF2D55"/>
+    <circle cx="43" cy="22" r="4.6" fill="#A8123A"/>
+    <circle cx="59" cy="22" r="4.6" fill="#3D0B1A"/>
+    <text x="600" y="27" text-anchor="middle" class="mono" font-size="13" letter-spacing="2.2" fill="#D3AFBB">PROJECTS // BUILD LOG</text>
+    <circle class="pulse" cx="1074" cy="22" r="3.1" fill="#FF8FA3"/>
+    <text x="1174" y="27" text-anchor="end" class="mono" font-size="12.5" letter-spacing="1.6" fill="#FF8FA3">04 SHIPPED</text>
+
+</g>
+<rect x="0.75" y="0.75" width="1198.5" height="564.5" rx="18" fill="none" stroke="#63112B" stroke-width="1.5"/>
+</svg>

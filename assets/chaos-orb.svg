@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" width="420" height="440" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Chaos, compiled — animated scarlet hex core</title>
+  <desc id="svgDesc">Animated scarlet hex core: a faceted rose-crimson crystal sits inside a dark hexagon with a pulsing glow, circled by two tilting gyroscope rings and slowly turning rune rings, diamonds and ticks. Caption: Chaos, compiled. Raw magic to clean code.</desc>
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#0D040A"/>
+      <stop offset="0.55" stop-color="#0A0308"/>
+      <stop offset="1" stop-color="#060205"/>
+    </linearGradient>
+    <radialGradient id="winGlow" cx="0.5" cy="0.28" r="0.8">
+      <stop offset="0" stop-color="#D7143A" stop-opacity="0.25"/>
+      <stop offset="0.55" stop-color="#8E112D" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#08030B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FF8FA3" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="winClip">
+      <rect x="0.75" y="0.75" width="418.5" height="438.5" rx="18"/>
+    </clipPath>
+    <radialGradient id="orbHalo" cx="210" cy="206" r="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF2D55" stop-opacity="0.34"/>
+      <stop offset="0.42" stop-color="#B81139" stop-opacity="0.16"/>
+      <stop offset="0.78" stop-color="#4A0D1E" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#08030B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="0.5" cy="0.48" r="0.55">
+      <stop offset="0" stop-color="#FFE8ED" stop-opacity="0.42"/>
+      <stop offset="0.38" stop-color="#FF5C77" stop-opacity="0.3"/>
+      <stop offset="0.75" stop-color="#D7143A" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#D7143A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crystalGrad" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFF7F9"/>
+      <stop offset="0.3" stop-color="#FFD6E0"/>
+      <stop offset="0.62" stop-color="#FF5C77"/>
+      <stop offset="1" stop-color="#7C0D24"/>
+    </linearGradient>
+    <linearGradient id="ringFade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8FA3"/>
+      <stop offset="0.5" stop-color="#FF2D55"/>
+      <stop offset="1" stop-color="#8E112D"/>
+    </linearGradient>
+    <filter id="crownShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#FF2D55" flood-opacity="0.8"/>
+    </filter>
+
+  </defs>
+  <style>
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .blink { animation: hudBlink 1.18s steps(1, end) infinite; }
+    .pulse { animation: hudPulse 3.8s ease-in-out infinite; }
+    .spin { animation: hudSpin 70s linear infinite; }
+    .spin.rev { animation-direction: reverse; animation-duration: 46s; }
+    .dash { animation: hudDash 9s linear infinite; }
+    .float { animation: hudFloat 5.2s ease-in-out infinite; }
+    .ember { animation: hudEmber 6.5s ease-in infinite; }
+    @keyframes hudBlink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @keyframes hudPulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes hudSpin { to { transform: rotate(360deg); } }
+    @keyframes hudDash { to { stroke-dashoffset: -260; } }
+    @keyframes hudFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes hudEmber {
+      0% { transform: translateY(0); opacity: 0; }
+      18% { opacity: .9; }
+      100% { transform: translateY(-62px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+
+    .ringA { animation: hudSpin 58s linear infinite; }
+    .ringB { animation: hudSpin 40s linear infinite reverse; }
+    .core { animation: coreBreathe 4.4s ease-in-out infinite; }
+    .twinkle { animation: twinkle 3.6s ease-in-out infinite; }
+    .orbitA { animation: orbSpinA 9s linear infinite; }
+    .orbitB { animation: orbSpinB 12s linear infinite; }
+    @keyframes orbSpinA { from { transform: rotate(-24deg); } to { transform: rotate(336deg); } }
+    @keyframes orbSpinB { from { transform: rotate(24deg); } to { transform: rotate(-336deg); } }
+    @keyframes coreBreathe {
+      0%, 100% { transform: scale(0.975); opacity: 0.86; }
+      50% { transform: scale(1.035); opacity: 1; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.95; }
+    }
+</style>
+<g clip-path="url(#winClip)">
+<rect width="420" height="440" fill="url(#winBg)"/><rect width="420" height="440" fill="url(#winGlow)"/><rect width="420" height="440" fill="url(#dotGrid)"/>
+
+    <!-- halo -->
+    <circle cx="210" cy="206" r="188" fill="url(#orbHalo)"/>
+
+    <!-- outer orbit -->
+    <g class="ringA">
+      <circle cx="210" cy="206" r="128" fill="none" stroke="#FF2D55" stroke-width="1.5" opacity="0.85"/>
+      <circle cx="210" cy="206" r="121" fill="none" stroke="#FF5C77" stroke-width="1" stroke-dasharray="2 9" opacity="0.55"/>
+      <polygon points="316.52,267.5 210,329 103.48,267.5 103.48,144.5 210,83 316.52,144.5" fill="none" stroke="#FF5C77" stroke-width="1" opacity="0.24"/>
+      <path d="M339 206L347 206M337.9 222.84L345.83 223.88M334.6 239.39L342.33 241.46M329.18 255.37L336.57 258.43M321.72 270.5L328.65 274.5M312.34 284.53L318.69 289.4M301.22 297.22L306.87 302.87M288.53 308.34L293.4 314.69M274.5 317.72L278.5 324.65M259.37 325.18L262.43 332.57M243.39 330.6L245.46 338.33M226.84 333.9L227.88 341.83M210 335L210 343M193.16 333.9L192.12 341.83M176.61 330.6L174.54 338.33M160.63 325.18L157.57 332.57M145.5 317.72L141.5 324.65M131.47 308.34L126.6 314.69M118.78 297.22L113.13 302.87M107.66 284.53L101.31 289.4M98.28 270.5L91.35 274.5M90.82 255.37L83.43 258.43M85.4 239.39L77.67 241.46M82.1 222.84L74.17 223.88M81 206L73 206M82.1 189.16L74.17 188.12M85.4 172.61L77.67 170.54M90.82 156.63L83.43 153.57M98.28 141.5L91.35 137.5M107.66 127.47L101.31 122.6M118.78 114.78L113.13 109.13M131.47 103.66L126.6 97.31M145.5 94.28L141.5 87.35M160.63 86.82L157.57 79.43M176.61 81.4L174.54 73.67M193.16 78.1L192.12 70.17M210 77L210 69M226.84 78.1L227.88 70.17M243.39 81.4L245.46 73.67M259.37 86.82L262.43 79.43M274.5 94.28L278.5 87.35M288.53 103.66L293.4 97.31M301.22 114.78L306.87 109.13M312.34 127.47L318.69 122.6M321.72 141.5L328.65 137.5M329.18 156.63L336.57 153.57M334.6 172.61L342.33 170.54M337.9 189.16L345.83 188.12" fill="none" stroke="#FF8FA3" stroke-width="1.1" opacity="0.42"/>
+      <polygon points="338,201.8 342.2,206 338,210.2 333.8,206" fill="#FFD6E0" stroke="#FF2D55" stroke-width="0.8"/><polygon points="274,312.65 278.2,316.85 274,321.05 269.8,316.85" fill="#FFD6E0" stroke="#FF2D55" stroke-width="0.8"/><polygon points="146,312.65 150.2,316.85 146,321.05 141.8,316.85" fill="#FFD6E0" stroke="#FF2D55" stroke-width="0.8"/><polygon points="82,201.8 86.2,206 82,210.2 77.8,206" fill="#FFD6E0" stroke="#FF2D55" stroke-width="0.8"/><polygon points="146,90.95 150.2,95.15 146,99.35 141.8,95.15" fill="#FFD6E0" stroke="#FF2D55" stroke-width="0.8"/><polygon points="274,90.95 278.2,95.15 274,99.35 269.8,95.15" fill="#FFD6E0" stroke="#FF2D55" stroke-width="0.8"/>
+    </g>
+
+    <!-- inner orbit, counter-clockwise -->
+    <g class="ringB">
+      <circle cx="210" cy="206" r="101" fill="none" stroke="#FF5C77" stroke-width="1.2" opacity="0.55"/>
+      <circle cx="210" cy="206" r="94" fill="none" stroke="#FF8FA3" stroke-width="1" stroke-dasharray="13 8" opacity="0.42"/>
+      <polygon points="298,206 254,282.21 166,282.21 122,206 166,129.79 254,129.79" fill="none" stroke="#FF8FA3" stroke-width="1" opacity="0.34"/>
+      <circle cx="297.47" cy="256.50" r="3.2" fill="#FFD6E0" /><circle cx="122.53" cy="256.50" r="3.2" fill="#FFD6E0" /><circle cx="210.00" cy="105.00" r="3.2" fill="#FFD6E0" />
+      <circle cx="210.00" cy="307.00" r="2.2" fill="#FF5C77" /><circle cx="122.53" cy="155.50" r="2.2" fill="#FF5C77" /><circle cx="297.47" cy="155.50" r="2.2" fill="#FF5C77" />
+    </g>
+
+    <!-- fixed cardinal accents -->
+    <polygon points="210,57 213,60 210,63 207,60" fill="#FF5C77" opacity="0.8"/>
+    <polygon points="210,349 213,352 210,355 207,352" fill="#FF5C77" opacity="0.8"/>
+    <polygon points="64,203 67,206 64,209 61,206" fill="#FF8FA3" opacity="0.7"/>
+    <polygon points="356,203 359,206 356,209 353,206" fill="#FF8FA3" opacity="0.7"/>
+
+    <!-- glowing crystal core -->
+    <g transform="translate(210 204)">
+      <g class="core">
+        <circle r="78" fill="url(#coreGlow)"/>
+        <polygon points="54.56,31.5 0,63 -54.56,31.5 -54.56,-31.5 0,-63 54.56,-31.5" fill="#15060E" fill-opacity="0.9" stroke="#FF8FA3" stroke-width="1.4"/>
+        <polygon points="46.77,27 0,54 -46.77,27 -46.77,-27 0,-54 46.77,-27" fill="none" stroke="#FF5C77" stroke-width="1" stroke-dasharray="3 5" opacity="0.55"/>
+        <circle r="46" fill="#0B0308" opacity="0.8"/>
+
+        <!-- gyroscope orbit rings -->
+        <g class="orbitA">
+          <ellipse rx="47" ry="16" fill="none" stroke="#FF8FA3" stroke-width="1.1" opacity="0.62"/>
+          <circle cx="47" cy="0" r="2.7" fill="#FFD6E0"/>
+        </g>
+        <g class="orbitB">
+          <ellipse rx="47" ry="16" fill="none" stroke="#FF5C77" stroke-width="1" opacity="0.45"/>
+          <circle cx="-47" cy="0" r="2.2" fill="#FF8FA3"/>
+        </g>
+
+        <!-- faceted hex crystal -->
+        <g filter="url(#crownShadow)">
+          <polygon points="0,-42 22,-9 15,28 0,40 -15,28 -22,-9" fill="url(#crystalGrad)" stroke="#FFD6E0" stroke-width="1.2" stroke-linejoin="round"/>
+        </g>
+        <polygon points="0,-42 -22,-9 0,2" fill="#FFE3EA" opacity="0.72"/>
+        <polygon points="0,-42 22,-9 0,2" fill="#FFF4F6" opacity="0.45"/>
+        <polygon points="0,2 -22,-9 -15,28 0,40" fill="#FF8FA3" opacity="0.5"/>
+        <polygon points="0,2 22,-9 15,28 0,40" fill="#A50F31" opacity="0.72"/>
+        <polyline points="-22,-9 0,2 22,-9" fill="none" stroke="#FFF7F9" stroke-width="1" opacity="0.9"/>
+        <line x1="0" y1="2" x2="0" y2="40" stroke="#FFF7F9" stroke-width="1" opacity="0.75"/>
+        <line x1="0" y1="-42" x2="0" y2="2" stroke="#FFF7F9" stroke-width="0.9" opacity="0.8"/>
+        <polygon points="0,-18.6 5.6,-13 0,-7.4 -5.6,-13" fill="#FFFFFF" opacity="0.96"/>
+        <polygon points="0,-15.5 2.5,-13 0,-10.5 -2.5,-13" fill="#FF2D55" opacity="0.78"/>
+        <circle cx="0" cy="20" r="1.8" fill="#FFF4F6" opacity="0.9"/>
+      </g>
+    </g>
+
+    <circle class="twinkle" style="animation-delay:-0.2s" cx="72" cy="118" r="1.8" fill="#FFD6E0"/><circle class="twinkle" style="animation-delay:-1.3s" cx="348" cy="132" r="1.5" fill="#FFD6E0"/><circle class="twinkle" style="animation-delay:-2.1s" cx="60" cy="286" r="2.0" fill="#FFD6E0"/><circle class="twinkle" style="animation-delay:-0.8s" cx="356" cy="276" r="1.7" fill="#FFD6E0"/><circle class="twinkle" style="animation-delay:-1.8s" cx="158" cy="84" r="1.6" fill="#FFD6E0"/><circle class="twinkle" style="animation-delay:-2.6s" cx="292" cy="66" r="1.4" fill="#FFD6E0"/><circle class="twinkle" style="animation-delay:-1.1s" cx="112" cy="334" r="1.5" fill="#FFD6E0"/><circle class="twinkle" style="animation-delay:-0.5s" cx="326" cy="350" r="1.8" fill="#FFD6E0"/>
+
+    <!-- caption -->
+    <line x1="122" y1="369" x2="168" y2="369" stroke="#FF5C77" stroke-width="1" opacity="0.45"/>
+    <line x1="252" y1="369" x2="298" y2="369" stroke="#FF5C77" stroke-width="1" opacity="0.45"/>
+    <polygon points="210,365.8 213.2,369 210,372.2 206.8,369" fill="#FF8FA3"/>
+    <text x="210" y="397" text-anchor="middle" class="mono" font-size="19" font-weight="700" letter-spacing="2.8" fill="#FFD6E0">CHAOS, COMPILED.</text>
+    <text x="210" y="420" text-anchor="middle" class="mono" font-size="12.8" letter-spacing="1.9" fill="#B58C9A">RAW MAGIC  →  CLEAN CODE</text>
+
+
+    <rect x="0" y="0" width="420" height="44" fill="#0A0308" opacity="0.72"/>
+    <line x1="0" y1="44" x2="420" y2="44" stroke="#2D0B16" stroke-width="1"/>
+    <circle cx="27" cy="22" r="4.6" fill="#FF2D55"/>
+    <circle cx="43" cy="22" r="4.6" fill="#A8123A"/>
+    <circle cx="59" cy="22" r="4.6" fill="#3D0B1A"/>
+    <text x="210" y="27" text-anchor="middle" class="mono" font-size="13" letter-spacing="2.2" fill="#D3AFBB">HEX_CORE.EXE</text>
+    <circle class="pulse" cx="345.6" cy="22" r="3.1" fill="#FF8FA3"/>
+    <text x="394" y="27" text-anchor="end" class="mono" font-size="12.5" letter-spacing="1.6" fill="#FF8FA3">LIVE</text>
+
+</g>
+<rect x="0.75" y="0.75" width="418.5" height="438.5" rx="18" fill="none" stroke="#63112B" stroke-width="1.5"/>
+</svg>
