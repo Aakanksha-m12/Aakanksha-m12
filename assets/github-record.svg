@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="svgTitle svgDesc">
   <title id="svgTitle">GitHub record — @Aakanksha-m12</title>
-  <desc id="svgDesc">GitHub record for Aakanksha-m12: 79 public contributions in the last year, 21 active days, a longest streak of 7 days and 7 public repositories. Top languages: Java 68%, JavaScript 16%, CSS 9%, TypeScript 7%. A twelve-week activity bar chart appears alongside.</desc>
+  <desc id="svgDesc">GitHub record for Aakanksha-m12: 101 all contributions in the last year, 27 active days, a longest streak of 8 days and 7 public repositories. Top languages: Java 68%, JavaScript 16%, CSS 9%, TypeScript 7%. A twelve-week activity bar chart appears alongside.</desc>
   <defs>
     <linearGradient id="winBg" x1="0" y1="0" x2="0.35" y2="1">
       <stop offset="0" stop-color="#0D040A"/>
@@ -91,24 +91,24 @@
       <rect x="48" y="120" width="264" height="104" rx="13" fill="url(#tileGrad)" stroke="#2D0B16" stroke-width="1.2"/>
       <rect x="68" y="120" width="72" height="2.4" rx="1.2" fill="#FF2D55" opacity="0.9"/>
       <text x="68" y="152" class="mono" font-size="11.6" letter-spacing="1.8" fill="#B58C9A">CONTRIBUTIONS · LAST YEAR</text>
-      <text x="68" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="#FF2D55" opacity="0.5" filter="url(#numGlow)">79</text>
-      <text x="68" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="url(#valueGrad)">79</text>
-      <text x="126.1" y="202" class="mono" font-size="11.6" letter-spacing="1.7" fill="#FF5C77">PUBLIC</text>
+      <text x="68" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="#FF2D55" opacity="0.5" filter="url(#numGlow)">101</text>
+      <text x="68" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="url(#valueGrad)">101</text>
+      <text x="149.4" y="202" class="mono" font-size="11.6" letter-spacing="1.7" fill="#FF5C77">ALL</text>
     </g>
     <g>
       <rect x="328" y="120" width="264" height="104" rx="13" fill="url(#tileGrad)" stroke="#2D0B16" stroke-width="1.2"/>
       <rect x="348" y="120" width="72" height="2.4" rx="1.2" fill="#FF2D55" opacity="0.9"/>
       <text x="348" y="152" class="mono" font-size="11.6" letter-spacing="1.8" fill="#B58C9A">ACTIVE DAYS</text>
-      <text x="348" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="#FF2D55" opacity="0.5" filter="url(#numGlow)">21</text>
-      <text x="348" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="url(#valueGrad)">21</text>
+      <text x="348" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="#FF2D55" opacity="0.5" filter="url(#numGlow)">27</text>
+      <text x="348" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="url(#valueGrad)">27</text>
       <text x="406.1" y="202" class="mono" font-size="11.6" letter-spacing="1.7" fill="#FF5C77">/ 365</text>
     </g>
     <g>
       <rect x="608" y="120" width="264" height="104" rx="13" fill="url(#tileGrad)" stroke="#2D0B16" stroke-width="1.2"/>
       <rect x="628" y="120" width="72" height="2.4" rx="1.2" fill="#FF2D55" opacity="0.9"/>
       <text x="628" y="152" class="mono" font-size="11.6" letter-spacing="1.8" fill="#B58C9A">LONGEST STREAK</text>
-      <text x="628" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="#FF2D55" opacity="0.5" filter="url(#numGlow)">7</text>
-      <text x="628" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="url(#valueGrad)">7</text>
+      <text x="628" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="#FF2D55" opacity="0.5" filter="url(#numGlow)">8</text>
+      <text x="628" y="202" class="mono" font-size="38" font-weight="700" letter-spacing="0.5" fill="url(#valueGrad)">8</text>
       <text x="662.8" y="202" class="mono" font-size="11.6" letter-spacing="1.7" fill="#FF5C77">DAYS</text>
     </g>
     <g>
@@ -160,21 +160,22 @@
 <rect x="699.5" y="400" width="22" height="4" rx="5" fill="url(#weekGrad)" opacity="0.45"/>
 <rect x="741.17" y="400" width="22" height="4" rx="5" fill="url(#weekGrad)" opacity="0.45"/>
 <rect x="782.83" y="400" width="22" height="4" rx="5" fill="url(#weekGrad)" opacity="0.45"/>
-<rect x="824.5" y="375.66" width="22" height="28.34" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
-<text x="835.5" y="368.66" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">7</text>
-<rect x="866.17" y="400" width="22" height="4" rx="5" fill="url(#weekGrad)" opacity="0.45"/>
-<rect x="907.83" y="375.66" width="22" height="28.34" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
-<text x="918.83" y="368.66" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">7</text>
-<rect x="949.5" y="388.76" width="22" height="15.24" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
-<text x="960.5" y="381.76" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">2</text>
+<rect x="824.5" y="353.29" width="22" height="50.71" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="835.5" y="346.29" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">15</text>
+<rect x="866.17" y="380.43" width="22" height="23.57" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="877.17" y="373.43" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">5</text>
+<rect x="907.83" y="375" width="22" height="29" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="918.83" y="368" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">7</text>
+<rect x="949.5" y="385.86" width="22" height="18.14" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="960.5" y="378.86" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">3</text>
 <rect x="991.17" y="318" width="22" height="86" rx="5" fill="url(#weekHot)" opacity="0.95"/>
-<text x="1002.17" y="311" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">29</text>
-<rect x="1032.83" y="378.28" width="22" height="25.72" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
-<text x="1043.83" y="371.28" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">6</text>
-<rect x="1074.5" y="391.38" width="22" height="12.62" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
-<text x="1085.5" y="384.38" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">1</text>
-<rect x="1116.17" y="325.86" width="22" height="78.14" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
-<text x="1127.17" y="318.86" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">26</text>
+<text x="1002.17" y="311" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">28</text>
+<rect x="1032.83" y="375" width="22" height="29" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="1043.83" y="368" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">7</text>
+<rect x="1074.5" y="375" width="22" height="29" rx="5" fill="url(#weekGrad)" opacity="0.95"/>
+<text x="1085.5" y="368" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">7</text>
+<rect x="1116.17" y="318" width="22" height="86" rx="5" fill="url(#weekHot)" opacity="0.95"/>
+<text x="1127.17" y="311" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF8FA3">28</text>
 <text x="648" y="421" class="mono" font-size="10.2" letter-spacing="1.3" fill="#8A6473">WEEK OF OCT 04</text>
 <text x="1148" y="421" text-anchor="end" class="mono" font-size="10.2" letter-spacing="1.3" fill="#8A6473">WEEK OF DEC 20</text>
     </g>
