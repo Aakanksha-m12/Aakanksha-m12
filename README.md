@@ -2,18 +2,18 @@
 
 <table>
   <tr>
-    <td width="67%">
+    <td width="67%" valign="top">
       <img src="./assets/profile-card.svg" width="100%" alt="System profile card: Aakanksha, CS student and web developer, focused on web interfaces and reliable backends">
     </td>
-    <td width="33%">
+    <td width="33%" valign="top">
       <img src="./assets/avatar-frame.svg" width="100%" alt="Scarlet Sorceress sigil artwork: a sorceress seen from behind with a glowing tiara, raised hands and hex sigils before a crimson moon">
     </td>
   </tr>
   <tr>
-    <td width="67%">
+    <td width="67%" valign="top">
       <img src="./assets/whoami.svg" width="100%" alt="Whoami log: Aakanksha, a CS student who turns messy ideas into structured, working software using React, Vite and CSS for the web and Java, Spring Boot and MySQL for backends">
     </td>
-    <td width="33%">
+    <td width="33%" valign="top">
       <img src="./assets/chaos-orb.svg" width="100%" alt="Chaos, compiled: a glowing faceted crystal orb inside turning hex orbit rings, raw magic turned into clean code">
     </td>
   </tr>
@@ -25,18 +25,18 @@
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <a href="https://github.com/Aakanksha-m12/N-logistics"><img src="./assets/btn-n-logistics.svg" width="100%" alt="Open the N-logistics repository"></a>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <a href="https://github.com/Aakanksha-m12/smart-roster"><img src="./assets/btn-smart-roster.svg" width="100%" alt="Open the smart-roster repository"></a>
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <a href="https://github.com/Aakanksha-m12/spliteasy-Aakanksha"><img src="./assets/btn-spliteasy.svg" width="100%" alt="Open the spliteasy-Aakanksha repository"></a>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <a href="https://github.com/Aakanksha-m12/CreatorPulse"><img src="./assets/btn-creatorpulse.svg" width="100%" alt="Open the CreatorPulse repository"></a>
     </td>
   </tr>
